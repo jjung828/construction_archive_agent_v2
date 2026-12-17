@@ -7,6 +7,853 @@
 - Related articles: 1
 - Summary: 아이에스동서 관련 유사 기사 1건이 수집됨. 대표 기사: 벌금형 받고도 또 사망사고…아이에스동서 안전관리 도마 위 - 코리아데일리
 
+https://news.google.com/rss/articles/CBMickFVX3lxTFBaWElONVpYMkhGMmtHT3UyR28tcTd4M0JYNWdITElPN19BVHhsY1Mza2NzRXl6MjE3NXU0ZnBiVkJ1MjQteDNXRjgyS3E4bDdCcktKaEVUNVJZUEk3SHhseFAwN05YNUY1NTBtY2FYNW1MQQ?oc=5
+
+## 중흥토건 - 평택시, 브레인시티 8개 기업 5700억원 투자협약 체결 - 뉴시스
+- Category: 기타
+- Sentiment: 중립
+- Importance: 1 / 5
+- Related articles: 1
+- Summary: 중흥토건 관련 유사 기사 1건이 수집됨. 대표 기사: 평택시, 브레인시티 8개 기업 5700억원 투자협약 체결 - 뉴시스
+
+https://news.google.com/rss/articles/CBMiYEFVX3lxTE8yVWd1TkVpTHhDRmZWSVZWMS1ZWHhlODZFb1JxbnJISUR0eHV3bXNubUM0RTVoaC11Q2FoaXktMW1sZHNZLXVGWFpENDhndWxUalVqWFRuLXZyYmlSdjJ2RtIBeEFVX3lxTFBSMFVWRmZCZmpIbmZOcEpvbjJ1UDhfdnBiM1BNdVQ2bVBZd3lINC1kVklnSk04bmtobDNnOWs1MkFmNU5xSVYzbXY0TVR0bGVDenJqZ09uSUZXQkEwbGtxakM5dUJLSVRlLW9YTHRpSUNvOE1uZFZlTg?oc=5
+
+## 중흥토건 - 무안소방서, 다중이용업소 안전관리 우수업소 현판식 개최 - 호남타임즈
+- Category: 안전사고
+- Sentiment: 중립
+- Importance: 1 / 5
+- Related articles: 1
+- Summary: 중흥토건 관련 유사 기사 1건이 수집됨. 대표 기사: 무안소방서, 다중이용업소 안전관리 우수업소 현판식 개최 - 호남타임즈
+
+https://news.google.com/rss/articles/CBMibkFVX3lxTE5nVEZ3bE01Si1rWGRRcEN3QVZmY2tBVE9YclVPX3FWN0dQb0dSckZRUUhNVExXbWM5R0lSc3JpckJZa2JONE9vVW5RYVJ6VjlweVo2bFVpVmk1ckpFbkVTUzV3VzFReW5mR0s3MXpn?oc=5
+
+## 대방건설 - [포토]성유진,핀 앞에 붙여 버디를 노린다 - 이데일리TV
+- Category: 기타
+- Sentiment: 중립
+- Importance: 1 / 5
+- Related articles: 1
+- Summary: 대방건설 관련 유사 기사 1건이 수집됨. 대표 기사: [포토]성유진,핀 앞에 붙여 버디를 노린다 - 이데일리TV
+
+https://news.google.com/rss/articles/CBMiekFVX3lxTFBOdm13eWJZZm01S0tmSkVOaUhYQkVBWE80SlVOejh1al9NYjdPd1F0b0ozMEpUU1kwSVQ2NExjYVpvRTQ3UnBuVUtoTlNpYzRMQzRGZVRtOGxWUnJLejBuU2xmVGprOHI0aHFQWlFNcWZmd2Y3OURuYXp3?oc=5
+
+## 쌍용건설 - 쌍용건설, ‘MOHH’ 친환경 건설상 수상 [건설·분양오늘] - 시사오늘
+- Category: 분양
+- Sentiment: 긍정
+- Importance: 3 / 5
+- Related articles: 1
+- Summary: 쌍용건설 관련 유사 기사 1건이 수집됨. 대표 기사: 쌍용건설, ‘MOHH’ 친환경 건설상 수상 [건설·분양오늘] - 시사오늘
+
+https://news.google.com/rss/articles/CBMia0FVX3lxTE5ZMTJ5WktPdkhLc284a2V2TzkwRmhtbUVtOUNFRl8xOUQyTTFMOW9ZTG5qa3NPa2FsTGhMNllFLTVIZ19lSmF0cXI4M1l6Qnl4M0JxVDZYVlUzaFk1MEVMM01rYWswZGxya2VR?oc=5
+
+## 쌍용건설 - 쌍용건설, 싱가포르 최대 병원서 친환경 건설 역량 입증 - 건설이코노미뉴스
+- Category: ESG
+- Sentiment: 긍정
+- Importance: 1 / 5
+- Related articles: 1
+- Summary: 쌍용건설 관련 유사 기사 1건이 수집됨. 대표 기사: 쌍용건설, 싱가포르 최대 병원서 친환경 건설 역량 입증 - 건설이코노미뉴스
+
+https://news.google.com/rss/articles/CBMiZkFVX3lxTE1SbnNBU2hGUkQxTThhUWFFMDVJbXZsVU9UU2kwZFZxTlNpM2xOU09DY1JzLVotT3NRclp3dFFVd25ON3Q3dy1zYVBBSzhlMGZlQ0N5Y3MwVDVjbU54TTN6RVpkajlhUQ?oc=5
+
+## 쌍용건설 - 쌍용건설, 싱가포르 우드랜드 종합병원 ‘친환경 건설상’ 수상 - 조세금융신문
+- Category: ESG
+- Sentiment: 긍정
+- Importance: 5 / 5
+- Related articles: 1
+- Summary: 쌍용건설 관련 유사 기사 1건이 수집됨. 대표 기사: 쌍용건설, 싱가포르 우드랜드 종합병원 ‘친환경 건설상’ 수상 - 조세금융신문
+
+https://news.google.com/rss/articles/CBMiY0FVX3lxTE4xRzZyMjZ5YV9JUjFrNlAzUWRSX3hhYzB1c0x6UmdIRzEzZjBzNUlvWFRyT1E0Y2dsZG9mVWNhZUgtUHZlT0VMREtVeW1qb1pVVk9UX3Zaa0tfOHkxREdtWUNJcw?oc=5
+
+## 쌍용건설 - [건설브리핑] 쌍용건설, 우드랜드 종합병원 MOHH 수상 외 - 서울파이낸스
+- Category: 기타
+- Sentiment: 중립
+- Importance: 1 / 5
+- Related articles: 1
+- Summary: 쌍용건설 관련 유사 기사 1건이 수집됨. 대표 기사: [건설브리핑] 쌍용건설, 우드랜드 종합병원 MOHH 수상 외 - 서울파이낸스
+
+https://news.google.com/rss/articles/CBMiakFVX3lxTE9yLUwwdk1vTDNaUjRVR2xOcHRvanZGWVI5WE1tQWNiWmFmeTRNbTFJdnNkMDRsdURkUUlqODZEQUViVFYyQlFzTk5aWDNjejd5YzZwMVBTNXl3Smk1ZVBlSV9nRVlLSjJqLUE?oc=5
+
+## 쌍용건설 - 쌍용건설 시공 싱가포르 종합병원, 친환경·지속가능 건설부문상 - 연합뉴스
+- Category: ESG
+- Sentiment: 긍정
+- Importance: 1 / 5
+- Related articles: 1
+- Summary: 쌍용건설 관련 유사 기사 1건이 수집됨. 대표 기사: 쌍용건설 시공 싱가포르 종합병원, 친환경·지속가능 건설부문상 - 연합뉴스
+
+https://news.google.com/rss/articles/CBMiW0FVX3lxTE5zaFpqWmdtSzJZcE0zc2pGQ2YwWUp5RzBfWGY3SnI3ZWM0SlM0ZF93bnpZeklScUxBYWdUd0RKOUVhWW85bTY1ZUs0bTREaEczTHR1WFBBcGZvR2fSAWBBVV95cUxOcG1CbEM4dkttdkhyVlkwa1Jrc3hib3lSaF9CS3ZBaGtTWERCM1VNLV95ZzVkcF96QTlQOTdYc3dCdjB5UVhobE9kaVhBeTZEQkc5YmFJcnZjelc3WW4xdEU?oc=5
+
+## 쌍용건설 - 쌍용건설, 싱가포르 우드랜드 병원으로 친환경 건설부문상 수상 - 뉴스핌
+- Category: ESG
+- Sentiment: 긍정
+- Importance: 1 / 5
+- Related articles: 1
+- Summary: 쌍용건설 관련 유사 기사 1건이 수집됨. 대표 기사: 쌍용건설, 싱가포르 우드랜드 병원으로 친환경 건설부문상 수상 - 뉴스핌
+
+https://news.google.com/rss/articles/CBMiXEFVX3lxTE1OMGpBallyU2xrVGxyeUJrY215UnlkTHZuVUJLMkZiWVY4UGVHcERRZm5jWFZ2N2h2aFZtQkFKckU4NUFUNGY5WVdTQTJFaXBrNmZCNDNnX3FUcnBN?oc=5
+
+## 쌍용건설 - 글로벌세아그룹 쌍용건설, 싱가포르서 친환경 건설상 수상 - 한국경제
+- Category: ESG
+- Sentiment: 긍정
+- Importance: 1 / 5
+- Related articles: 1
+- Summary: 쌍용건설 관련 유사 기사 1건이 수집됨. 대표 기사: 글로벌세아그룹 쌍용건설, 싱가포르서 친환경 건설상 수상 - 한국경제
+
+https://news.google.com/rss/articles/CBMiWkFVX3lxTE1sSnJoRFlxX1oydmRqTldPcDZZcnU4MHNsbGdNSnpWSjIyNVN6azJOejFMLVRreE91bHRINjhmajhvYWxMbDdPZEMtbURQM05yaVFxRHVNTDBoZw?oc=5
+
+## 쌍용건설 - 글로벌세아 쌍용건설, 싱가포르 최대 규모 병원으로 친환경 건축상 수상 - 서울경제TV
+- Category: ESG
+- Sentiment: 긍정
+- Importance: 1 / 5
+- Related articles: 1
+- Summary: 쌍용건설 관련 유사 기사 1건이 수집됨. 대표 기사: 글로벌세아 쌍용건설, 싱가포르 최대 규모 병원으로 친환경 건축상 수상 - 서울경제TV
+
+https://news.google.com/rss/articles/CBMiZEFVX3lxTE16UElMX1ExYy15MklFY0ZpZ0xNckctSWExc3FvQ1I0YkgxSjRFaEdsNThtOFdKTllLb3EyYjBvX1dVb1gycEh5aFF5Zjh4bDdnei1DWm5aTFZ6S1FWVlY1LUdvQzM?oc=5
+
+## 쌍용건설 - 쌍용건설, 싱가포르 우드랜드 병원 친환경 건설상 - FETV
+- Category: ESG
+- Sentiment: 긍정
+- Importance: 1 / 5
+- Related articles: 2
+- Summary: 쌍용건설 관련 유사 기사 2건이 수집됨. 대표 기사: 쌍용건설, 싱가포르 우드랜드 병원 친환경 건설상 - FETV
+
+https://news.google.com/rss/articles/CBMiaEFVX3lxTE1IZFB5UTdncXZmN0hmMzRKV1VCc29WaGRlakRmYktoMlZMY2hOaHBlRXkwN1dOdF9kOURQQ0R4bnRveks0MFQ0eFk0SHEyR2FDRGdMZTVyV3hvb0JjLU5hN1FOY0laeVBG?oc=5
+https://news.google.com/rss/articles/CBMiS0FVX3lxTE9DVzM0YVJ2bTdLbDllZXVyX1J2RFVuSDZjWUxaR2N6NFB3cmFPQ29JbTZ1a3d2UjczckkxbnN6LXJodXRoX0FyNXVOTQ?oc=5
+
+## 쌍용건설 - [건설레이더] 쌍용건설 건설부문상 수상…SM그룹은 우수협력사 시상 - 매일일보
+- Category: 기타
+- Sentiment: 중립
+- Importance: 1 / 5
+- Related articles: 1
+- Summary: 쌍용건설 관련 유사 기사 1건이 수집됨. 대표 기사: [건설레이더] 쌍용건설 건설부문상 수상…SM그룹은 우수협력사 시상 - 매일일보
+
+https://news.google.com/rss/articles/CBMiZEFVX3lxTE5mRXduaDdNS3pFQlRfaTF5UVhWVW05TE9NUzRiaUV4Vl8wRVF4SVB2UmpMZTlPeUNiVHFXVnZodkQ5dm1MWmVsSlpRaGZNUVo0NkRKZkxjMkxkZnZaUXppLURaT3k?oc=5
+
+## 쌍용건설 - 쌍용건설 시공 싱가포르 우드랜드병원, 친환경 건설상 - 코리아리포트
+- Category: ESG
+- Sentiment: 긍정
+- Importance: 1 / 5
+- Related articles: 1
+- Summary: 쌍용건설 관련 유사 기사 1건이 수집됨. 대표 기사: 쌍용건설 시공 싱가포르 우드랜드병원, 친환경 건설상 - 코리아리포트
+
+https://news.google.com/rss/articles/CBMicEFVX3lxTFB0eDVReloxcnpva3RPQ09SUF9PMFdPaE53QXBUdGxOZWtGdFg5NHI2VnFzZi1WQmlRNU9JWUhHb1NMWWs0SU1SY2toZFhxbGFXeklMTEJDWmNZZ0pjMnUwQzZvMEt0LTlQeVJkcUM3VXU?oc=5
+
+## 동부건설 - 동부건설, 올해 마지막 소통 행사 '동부 시네마 데이' 개최 - 전문건설신문
+- Category: 기타
+- Sentiment: 중립
+- Importance: 1 / 5
+- Related articles: 1
+- Summary: 동부건설 관련 유사 기사 1건이 수집됨. 대표 기사: 동부건설, 올해 마지막 소통 행사 '동부 시네마 데이' 개최 - 전문건설신문
+
+https://news.google.com/rss/articles/CBMia0FVX3lxTE9LUlAtSmlfWjlLaXJtRDBfRVVEZExTZVFLR2lsUkQtRzBpek9pelFxZ2UwbTlkSU01QmV6SUV2aVd1WUdiTVRPay1ETElLcU82V3Q2ZE1pelNIM2hoQnZHU1NvNDNSOXg1Qkpz?oc=5
+
+## 동부건설 - [건설 한눈에] IPARK현산·호반그룹 사회공헌 지속…동부건설 임직원 소통 강화 - 글로벌이코노믹
+- Category: ESG
+- Sentiment: 중립
+- Importance: 1 / 5
+- Related articles: 1
+- Summary: 동부건설 관련 유사 기사 1건이 수집됨. 대표 기사: [건설 한눈에] IPARK현산·호반그룹 사회공헌 지속…동부건설 임직원 소통 강화 - 글로벌이코노믹
+
+https://news.google.com/rss/articles/CBMihAFBVV95cUxQZGF3V0pINWhCbHR6aHVBUTRFdEhjVk5HZjFlQjIzMVlMYWMxSVR3QzVHblZuM0tTUnNvQ3ZCcV9uWVprZHgxT0M0akVzMmVBd3UxZE91YThHNEpraWV6SWg4d200R2pWR01vRWU4bElOVVZNUVJvMU5TWVpQeTVvYXBiN3A?oc=5
+
+## 동부건설 - 동부건설, 임직원 300명과 '시네마 데이' - 코리아리포트
+- Category: 기타
+- Sentiment: 중립
+- Importance: 1 / 5
+- Related articles: 1
+- Summary: 동부건설 관련 유사 기사 1건이 수집됨. 대표 기사: 동부건설, 임직원 300명과 '시네마 데이' - 코리아리포트
+
+https://news.google.com/rss/articles/CBMicEFVX3lxTE9hY1FQTjZteGEwX2VRSGxzWDNlT0RpNGpkYllyNmZSRDVLSW1VY25GZ0NHN2JDNUNlLV9SLUd4czJWSHdVeWgzX1hQUWgtY1hVeXg2SU8za2d6MjVrTEgxdl9vdURrTFNickczMWVXa0Q?oc=5
+
+## 신세계건설 - 9일 새 점포 3곳 문 여는 이마트…오프라인에 화력 집중 - 아시아투데이
+- Category: 기타
+- Sentiment: 중립
+- Importance: 1 / 5
+- Related articles: 1
+- Summary: 신세계건설 관련 유사 기사 1건이 수집됨. 대표 기사: 9일 새 점포 3곳 문 여는 이마트…오프라인에 화력 집중 - 아시아투데이
+
+https://news.google.com/rss/articles/CBMibkFVX3lxTE9YMmlob1VDbmFycXY2Z1NYWUVHZFRHQVJPSlBveS1oZ0NOSnVvNHpONGVPc0o3MGNyVGJmM1JjMnRBeG9pWExPSklkQ2YzRko5blBmUGhWeS1lVHZLX2ZROVlZdm92ZU9oQ1dPTG5B?oc=5
+
+## 한신공영 - 출퇴근 부담에 커지는 역세권 선호…청약·매매시장서 가격 경쟁력 부각 - 비즈트리뷴
+- Category: 분양
+- Sentiment: 중립
+- Importance: 1 / 5
+- Related articles: 1
+- Summary: 한신공영 관련 유사 기사 1건이 수집됨. 대표 기사: 출퇴근 부담에 커지는 역세권 선호…청약·매매시장서 가격 경쟁력 부각 - 비즈트리뷴
+
+https://news.google.com/rss/articles/CBMicEFVX3lxTE5KcDUxbmtkc1ZpWmY4YnEyZlE0XzZyMHhnaTE0ZWU0bk90RVNsS1VTa3plZGE1by1BQlFNTmxxRkh4bDllQXU1MkRhMTdNRXg3UXZLekViT2VyWUpTWDl2bkdOUThTcjdmUnk3dlpGNGI?oc=5
+
+## 한신공영 - 성남 원도심, 8호선 따라 1만6500가구 입주…금광동서 후속 개발 잇따라 - 브릿지경제
+- Category: 분양
+- Sentiment: 긍정
+- Importance: 1 / 5
+- Related articles: 1
+- Summary: 한신공영 관련 유사 기사 1건이 수집됨. 대표 기사: 성남 원도심, 8호선 따라 1만6500가구 입주…금광동서 후속 개발 잇따라 - 브릿지경제
+
+https://news.google.com/rss/articles/CBMiWkFVX3lxTE1ETEp1U0lJcnRveUFxSmc2QUR4d1dUWEFaMGx0cWRrQjhack1Ga3g0bGROMlZ1dTBhdnBjOG1JalpZaWJjR0lLNkJsTDYxWWFSYmtCVkZmUFAyZw?oc=5
+
+## 한신공영 - 수도권 '장시간 출퇴근' 수요 증가에 역세권 단지 선호 현상도 지속 - 팝콘뉴스
+- Category: 기타
+- Sentiment: 중립
+- Importance: 1 / 5
+- Related articles: 1
+- Summary: 한신공영 관련 유사 기사 1건이 수집됨. 대표 기사: 수도권 '장시간 출퇴근' 수요 증가에 역세권 단지 선호 현상도 지속 - 팝콘뉴스
+
+https://news.google.com/rss/articles/CBMib0FVX3lxTFBkN1d3RGFzckNhbjRoMElGZzd4UlA5RkFsZHd6LXdVVmxHaDVRZFZfVjRWRGtuSWNBSm4ybkR1eXJ2dWpuSUlpVWtGSnU0ajh1UUZoVHdfQW84emNNSlVLcFJzaV8yUjh3LUNzY2Y2VdIBckFVX3lxTE1ReDdTeU83dXBDczdqZEY1dVVVVXBGd2ZUbGU2d1FmZl9OQ1JSeUVkYWVWd0p5bldnNmszQjd2RHVtYTNJOFV4WVM3Y3NKUk03T3NaVGlwWXZHU3phZGVqTk9McGtCN2kzWWltWWNwdERLdw?oc=5
+
+## 금호건설 - 아이티켐 수주 79억6398만원, 매출 대비 12.81% - 데일리인베스트
+- Category: 수주
+- Sentiment: 긍정
+- Importance: 3 / 5
+- Related articles: 1
+- Summary: 금호건설 관련 유사 기사 1건이 수집됨. 대표 기사: 아이티켐 수주 79억6398만원, 매출 대비 12.81% - 데일리인베스트
+
+https://news.google.com/rss/articles/CBMia0FVX3lxTE1FT3dBdjNnMW4tV1J3a1BOTzlhS1FFekZUa2VEV0ZOOG9rcUZvakE3M05sYk1tRjNiVEV4Vk40RWkwS0llZno4X0xBMU0za0N0ME15QUhSUHo3dUNBbDlmVWF1TFVPdVY0SG5F0gFvQVVfeXFMUHFpUk9OMGFDWEI1X2lLQ1ZueGxucnlabEQ0SkY5bHRrS2plemhfTlE1YmV3M3NPbGgyZVZ3VEFFY3ZzMEZDZDJGcUlrUGMwTmdUdm5nWE5DWDM3V05UQWVjRDlGWHRzV0VBU1RqZHpR?oc=5
+
+## 금호건설 - E8 수주 18억9801만원, 매출 대비 114.65% - 데일리인베스트
+- Category: 수주
+- Sentiment: 긍정
+- Importance: 3 / 5
+- Related articles: 1
+- Summary: 금호건설 관련 유사 기사 1건이 수집됨. 대표 기사: E8 수주 18억9801만원, 매출 대비 114.65% - 데일리인베스트
+
+https://news.google.com/rss/articles/CBMibEFVX3lxTE1SMnJ4WC1tcHVJdGV3clpBSXhnd0VYWnlOUGltQUZSOXVSdmlNZWRxRnJMWHB4T29NMnBrbjE1eTgzTUMxM0RvTWZPeU5OS19SRU1RaFI1ZDdKTVBmS0tzNTBCeW43a3BieE5VMdIBb0FVX3lxTE5qMllycm5IQU9oMlA5VTlZd1pLOXNoRnAzOXZlU0xVbnZXZ0Q2bnhWZGpuMUhsUHFQRjFKaldMdlFtei1fR3Q0UDI3TGtxMXp2MXNiS2JuVUw0X1Y5WUhWZVA5UGFmYkRXWk4teWZaRQ?oc=5
+
+## 금호건설 - 김경훈(연구위원), SK하이닉스 지분 1억1,770만원 ↑ - 데일리인베스트
+- Category: 연구개발·기술
+- Sentiment: 중립
+- Importance: 1 / 5
+- Related articles: 1
+- Summary: 금호건설 관련 유사 기사 1건이 수집됨. 대표 기사: 김경훈(연구위원), SK하이닉스 지분 1억1,770만원 ↑ - 데일리인베스트
+
+https://news.google.com/rss/articles/CBMibEFVX3lxTE9aVmdLSUh1aGR2ZFc2OExvQlhmN0NDdlNtTHpZc3dhb09FNkNoVGRCS3lobzRJVkJSel9xVndZWnNtb2Rqck43MjllaFhSTktlT2NKc0ZyTFVFWi1uNDR2YTV2Y3o1M05nX0toTdIBb0FVX3lxTFA1a0RQVXN0Y1J2WTFISVNMV1NJWjFEX0NpSUtVbWk4ZDczYzlZOWdvazdZVDVab3FUVWkydFZ4bG5vREhCTEdHTDI2TzRKM1pVVzVJbUtxbXo2QlExZlhSOGctQmg1NXdnUVExMUhXdw?oc=5
+
+## 금호건설 - [비즈 인사이트] 건설사 판관비 일제히 증가…GS·롯데건설 매출 1조원 넘게 감소 - 서울타임즈뉴스
+- Category: 실적·재무
+- Sentiment: 중립
+- Importance: 5 / 5
+- Related articles: 1
+- Summary: 금호건설 관련 유사 기사 1건이 수집됨. 대표 기사: [비즈 인사이트] 건설사 판관비 일제히 증가…GS·롯데건설 매출 1조원 넘게 감소 - 서울타임즈뉴스
+
+https://news.google.com/rss/articles/CBMia0FVX3lxTE54UndGekxoNkhhTlRrLXpxY01FYWFndWYyZzg3b1pzM3FWWnRZZ0lhWFd4REVwWW9WRVJfbXk0UV9zWGhvSmpic09KbG5DZll5b3lWZHFqcjMxVkFUalNILTdvZDlJZU5kLW5n?oc=5
+
+## 금호건설 - 금호건설 수주 1135억원, 매출 대비 5.63% - 데일리인베스트
+- Category: 수주
+- Sentiment: 긍정
+- Importance: 3 / 5
+- Related articles: 1
+- Summary: 금호건설 관련 유사 기사 1건이 수집됨. 대표 기사: 금호건설 수주 1135억원, 매출 대비 5.63% - 데일리인베스트
+
+https://news.google.com/rss/articles/CBMia0FVX3lxTE9yZ3VOQ3BKbVBmN3hNcUVaaWxaY2dUaTh4RWM0SzJfUVVPT0llb0cwcVh0ZXZXWDlSUWJST09xU003eE5tZFJVbk1YTHpxNFlSdjRkYkE5dkc3dWhMZncyVW9UOWc0VnRjM01N0gFvQVVfeXFMUHl1eDY0a2JLbllxTmQ4MVZ6X25EUlU3cFNPamdXem1VYTBIQmJLYVZsVUEyNGg5NTdHU3h3OVVrMHhuWHlFeThwTnVERWZPa2t6TV9HTFk5VWZkQllxN1d5Y2REMERzSVFlN05ta004?oc=5
+
+## KCC건설 - 반도체주 강세에 뉴욕증시 반등…나스닥 1.48% 상승 마감 - www.ebn.co.kr
+- Category: 기타
+- Sentiment: 중립
+- Importance: 1 / 5
+- Related articles: 1
+- Summary: KCC건설 관련 유사 기사 1건이 수집됨. 대표 기사: 반도체주 강세에 뉴욕증시 반등…나스닥 1.48% 상승 마감 - www.ebn.co.kr
+
+https://news.google.com/rss/articles/CBMiaEFVX3lxTE80SXBBcWdEX0Nfa2hEZXZIUHFhWFpYY1BEdWFBTzFramtldUY5ZEJvdEUzNk1JZ2ZGTk05OGMtXzkwX1BLT09feUhPYVRjaHdUOGVlMFJLQUt1QjRCZ0x4Yjdranh0V280?oc=5
+
+## 태영건설 - ‘다산 복합’ T/K… 수주전 막바지 - 남양주뉴스
+- Category: 수주
+- Sentiment: 긍정
+- Importance: 3 / 5
+- Related articles: 1
+- Summary: 태영건설 관련 유사 기사 1건이 수집됨. 대표 기사: ‘다산 복합’ T/K… 수주전 막바지 - 남양주뉴스
+
+https://news.google.com/rss/articles/CBMiPEFVX3lxTE5SZjVnTzdEU3hsbktTdGczSzF6TU00YUpsX3JEc0lBeVdudU9fcEV6RXpwTzVxZUVVM2M3Wg?oc=5
+
+## 태영건설 - 태영건설, 한국도로공사와 1560억1434만원 규모 고속국도 건설공사 계약 - 디지털투데이
+- Category: 수주
+- Sentiment: 긍정
+- Importance: 1 / 5
+- Related articles: 1
+- Summary: 태영건설 관련 유사 기사 1건이 수집됨. 대표 기사: 태영건설, 한국도로공사와 1560억1434만원 규모 고속국도 건설공사 계약 - 디지털투데이
+
+https://news.google.com/rss/articles/CBMie0FVX3lxTE9zU01TU3RUVHNrVUN1eUF0dTlvbVczZUtTYWVqT1p2Q29Lb1dzNWJKMXZRTjlVaEpDNGo1TXZDYm1mZGFsZ1R1WTRTWkJ5Q0pDQUhNSWdTMWNtUDFlRFI0S3NObndtWE9sSG5EbWpWRmNvNWlvSFVYOXZuaw?oc=5
+
+## 코오롱글로벌 - 연말을 더욱 따뜻하게… 이천시 이웃사랑 기탁 잇따라 - 비전21뉴스
+- Category: 기타
+- Sentiment: 중립
+- Importance: 1 / 5
+- Related articles: 1
+- Summary: 코오롱글로벌 관련 유사 기사 1건이 수집됨. 대표 기사: 연말을 더욱 따뜻하게… 이천시 이웃사랑 기탁 잇따라 - 비전21뉴스
+
+https://news.google.com/rss/articles/CBMiYEFVX3lxTFB3QUYtNVpzeFV2MzlpdmJQUFRsU2VMczFhY3h6R2FWVURBQ3g4N2dCZkk3RmZCU1czTE5JWWlyLVdXdU5IQXBxN3VxNTRFTmh2NnJtUHNhS3prLWVEQWhGNg?oc=5
+
+## 계룡건설산업 - 금융 부담 낮춘 논산 중심 생활권 아파트 ‘엘리프 논산 디에디션’ 17일까지 정당계약! - 미디어파인
+- Category: 수주
+- Sentiment: 긍정
+- Importance: 1 / 5
+- Related articles: 1
+- Summary: 계룡건설산업 관련 유사 기사 1건이 수집됨. 대표 기사: 금융 부담 낮춘 논산 중심 생활권 아파트 ‘엘리프 논산 디에디션’ 17일까지 정당계약! - 미디어파인
+
+https://news.google.com/rss/articles/CBMibkFVX3lxTFA3WVZYYnQtYXlHZ2NrVUNoQkI5SVp0a1p4TkhoVlo0Um1zT2pVRHdZXy1QcmZ2MFJmeldLOWF4UW9qSjlUc1pWelBPUjZ4RUpUQlBrR09sNHl5WGFhM2tGSjdILVFVTGgzX3NPNDFB?oc=5
+
+## 계룡건설산업 - 체육진흥기금 고갈에도 이승찬 3선…정책토론회 없는 대전시체육회장 선거, 기업인의 영향력이 앞섰나 - 내외일보
+- Category: 기타
+- Sentiment: 중립
+- Importance: 1 / 5
+- Related articles: 1
+- Summary: 계룡건설산업 관련 유사 기사 1건이 수집됨. 대표 기사: 체육진흥기금 고갈에도 이승찬 3선…정책토론회 없는 대전시체육회장 선거, 기업인의 영향력이 앞섰나 - 내외일보
+
+https://news.google.com/rss/articles/CBMib0FVX3lxTE9SeVBkM2xGM0lqYU9Xcklja1ZJSnA2dVFONTBwQS1NWmFiOERlREwxeGNPeEtoenMzWldlR3FFZmlqdUQ0S2V5LXZJRFRBcnhXdUh2dEp3QUh5dV91TmlnNmFMYmJCUGVJMmVzdGZsNA?oc=5
+
+## 계룡건설산업 - AI 데이터센터가 건설주 끌어 올렸다…삼성E&A·iPark현대산업개발 '요동' - 핀포인트뉴스
+- Category: 기타
+- Sentiment: 긍정
+- Importance: 1 / 5
+- Related articles: 1
+- Summary: 계룡건설산업 관련 유사 기사 1건이 수집됨. 대표 기사: AI 데이터센터가 건설주 끌어 올렸다…삼성E&A·iPark현대산업개발 '요동' - 핀포인트뉴스
+
+https://news.google.com/rss/articles/CBMic0FVX3lxTE9jQWowR3pqR0xMUllMY0JmaXRnNmljVUgxcW1tM0d6dTNfVnc5cHFPbTVhZVdzNFUtdnZfQ2I5eHpQcjRLVnFsTVp2WEVJTDFOVGQ5aWNGWXRIc0k5bE5XRjhaUk1yRHRLUVRkSWEzczBXeGPSAXdBVV95cUxPSG5DM3IxbWN4VUFFdUw0ZjllRGhlbTEyZXlVSERfVkZzek45WjlnVGxXVXVVNmFnLWhERjNYVzdhWkdTaDVpUlNpbW9CeGZFS0hXYVVMYmNtNnhqZFZlM3l0dzBLWjBhWnJ6bkVuOG9MMkFtQ09Taw?oc=5
+
+## 계룡건설산업 - [2026 수주전]강남 심장부서 맞붙는 제일 vs 동양…상급지 입성 티켓 어디로? - 미디어펜
+- Category: 수주
+- Sentiment: 긍정
+- Importance: 3 / 5
+- Related articles: 1
+- Summary: 계룡건설산업 관련 유사 기사 1건이 수집됨. 대표 기사: [2026 수주전]강남 심장부서 맞붙는 제일 vs 동양…상급지 입성 티켓 어디로? - 미디어펜
+
+https://news.google.com/rss/articles/CBMiVEFVX3lxTE5YYkp1Y2hRV1hMb20xd1pRMWEtaS03aENhUGRSdGpnbGZPNUNHMzJzUUJDNXBpdUlNUWxRckNoa0dldldOM2R1QVJwb0ZVMVNRNlkzZNIBWEFVX3lxTE10VGdUbDlzWDlRVl9CVG5Ndm5fd3cyRUJGcVVFVkVTem1nVnZRWDZ3UVhwX1oxUTcwUm5sV09KVC16bHJoMTZXQml4RmVua1puREp6QVNuTGg?oc=5
+
+## 계룡건설산업 - ‘다산 복합’ T/K… 수주전 막바지 - 남양주뉴스
+- Category: 수주
+- Sentiment: 긍정
+- Importance: 3 / 5
+- Related articles: 1
+- Summary: 계룡건설산업 관련 유사 기사 1건이 수집됨. 대표 기사: ‘다산 복합’ T/K… 수주전 막바지 - 남양주뉴스
+
+https://news.google.com/rss/articles/CBMiPEFVX3lxTE5SZjVnTzdEU3hsbktTdGczSzF6TU00YUpsX3JEc0lBeVdudU9fcEV6RXpwTzVxZUVVM2M3Wg?oc=5
+
+## 두산에너빌리티 - 한국투자증권, ELW 236종목 신규 상장 - 한국경제
+- Category: 기타
+- Sentiment: 중립
+- Importance: 1 / 5
+- Related articles: 1
+- Summary: 두산에너빌리티 관련 유사 기사 1건이 수집됨. 대표 기사: 한국투자증권, ELW 236종목 신규 상장 - 한국경제
+
+https://news.google.com/rss/articles/CBMiWkFVX3lxTE1uU0lUTGRUTU9KWDZNZEFhQ2ZnSUg2b3p4VDhxSWMtdG5ZdDFyRlFEVUNnbVZXVXBSOE9IQnU3TF83dTBpbmQ0SlZEaGZFT0g1VG9xSkVMclFaUQ?oc=5
+
+## 두산에너빌리티 - 두산에너빌리티, 체코 원전 5.6조원 계약 유지…신규 시공사 선정 변수 - 톱스타뉴스
+- Category: 수주
+- Sentiment: 긍정
+- Importance: 5 / 5
+- Related articles: 1
+- Summary: 두산에너빌리티 관련 유사 기사 1건이 수집됨. 대표 기사: 두산에너빌리티, 체코 원전 5.6조원 계약 유지…신규 시공사 선정 변수 - 톱스타뉴스
+
+https://news.google.com/rss/articles/CBMickFVX3lxTFBNYlNEekNITmV0RUdqV1BQd042cG8wdVNOMzJFM0F1ZGpwN0lEdjdhcDAtR2t5NnZxaTBxUEtNekZLV3RKTlhrUnA3YUFTYnQ4YlhiMUxHb01ZUExDeW11QjBfeFZQbWRXWFU1X2FERWlBUQ?oc=5
+
+## 두산에너빌리티 - 중앙대 건설대학원, 2027년 글로벌건설CEO과정 교육생 모집 - 대한전문건설신문
+- Category: 기타
+- Sentiment: 중립
+- Importance: 1 / 5
+- Related articles: 1
+- Summary: 두산에너빌리티 관련 유사 기사 1건이 수집됨. 대표 기사: 중앙대 건설대학원, 2027년 글로벌건설CEO과정 교육생 모집 - 대한전문건설신문
+
+https://news.google.com/rss/articles/CBMiaEFVX3lxTFAzRk9nLW5ZZFotSThEekdXVjZHQTRmZmFjekF1WWVadWYyR2x6ZjlzX2l3UVpBUDZEYmdFYTl3YTFyc0c3TDJ2T21EU1A0dWdodUxxWWwtWkV4emU5a0hDaFl3WkpQWjI30gFsQVVfeXFMTWVyQkVoS1NtVWNITHpMYWdXV3pVNUVMenM2dHpRQU9xWDJQM1NGMVdhY0ZNNzVsWWpyVVFCYUVKOXlCOVhvZTZFODVzODZVdUZuSjF0aTNyT1FZaGVDYjRlNU1kX21NM2FwX2NT?oc=5
+
+## 호반건설 - 평택 위험물 창고서 선반 붕괴, 2명 고립 추정…대응 1단계(종합) - 한국면세뉴스
+- Category: 안전사고
+- Sentiment: 부정
+- Importance: 5 / 5
+- Related articles: 1
+- Summary: 호반건설 관련 유사 기사 1건이 수집됨. 대표 기사: 평택 위험물 창고서 선반 붕괴, 2명 고립 추정…대응 1단계(종합) - 한국면세뉴스
+
+https://news.google.com/rss/articles/CBMiakFVX3lxTE1mdVNHRXhWcDdxQl9xLW1ETDVHRkI5UFVWVVpVWkJXWnJIaGk3VE1MeXNwd29zaUZfOWM0MGV1eTBwVnhmN1h4YW4xNTdTSF83SEtCMGNfdGstX2pFTUhUTDZBbEZmSTBKUUE?oc=5
+
+## 호반건설 - [파워인터뷰 예고] 양희제 신의환경 대표 “해체공사는 해체용 비계가 중요…‘건축의 역순’으로 보지 말아야” - 팍스경제TV
+- Category: 인사·조직
+- Sentiment: 중립
+- Importance: 1 / 5
+- Related articles: 1
+- Summary: 호반건설 관련 유사 기사 1건이 수집됨. 대표 기사: [파워인터뷰 예고] 양희제 신의환경 대표 “해체공사는 해체용 비계가 중요…‘건축의 역순’으로 보지 말아야” - 팍스경제TV
+
+https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9SYmxwUXNjdTBtZFM5U0t6Wm5Ed3pCNDh0cGtiaktxUVFxZ0JwN1dBN2ZfZk9aUVVtWnR2S1VTX2Y4WDAyZUhpQ2wxUjRZanVGTGdIcmpYeXFLRDF1TjBvODF0eDIzRzA?oc=5
+
+## 호반건설 - 호반건설 첫 프리미엄 ‘호반써밋 에 - 이투데이
+- Category: 기타
+- Sentiment: 중립
+- Importance: 1 / 5
+- Related articles: 1
+- Summary: 호반건설 관련 유사 기사 1건이 수집됨. 대표 기사: 호반건설 첫 프리미엄 ‘호반써밋 에 - 이투데이
+
+https://news.google.com/rss/articles/CBMiaEFVX3lxTE0zVktiQnVwUm9jX284N084OTJPZVFHV0tYaDVyNW1Ic2RZblJwRFUzZno2blNiNVlsUEd1ZEJSN2VLNlpZU0RxLV96Qlp3X0JoaHNLZkJLNzV5c0Z3eWtXeldRSzczTFg0?oc=5
+
+## 호반건설 - 김대헌·김민성 법인 1조3587억 벌고 호반건설은 과징금 243억…구상권 침묵 속 조원태 한진칼엔 1조 : 알파경제TV - 알파경제
+- Category: 소송·제재
+- Sentiment: 부정
+- Importance: 5 / 5
+- Related articles: 1
+- Summary: 호반건설 관련 유사 기사 1건이 수집됨. 대표 기사: 김대헌·김민성 법인 1조3587억 벌고 호반건설은 과징금 243억…구상권 침묵 속 조원태 한진칼엔 1조 : 알파경제TV - 알파경제
+
+https://news.google.com/rss/articles/CBMibkFVX3lxTE9sZFlSNkxUN0t0YVNsMFM4bmRiUGo1c295T1l2RTljbXZlVTlXc3V3ZmlaOTJZNUVCNXl2YWt4V2RBeEp4MEFiZFVNMzN1anNDVGpJVUZtdkRYbnlIQzluRzB3UVdpUmF4R0g4VEJ3?oc=5
+
+## 호반건설 - 호반건설, 인천 검단 가현구역 사업 참여 공식화…“새 집행부와 신속 추진” - 매일경제
+- Category: 기타
+- Sentiment: 중립
+- Importance: 1 / 5
+- Related articles: 1
+- Summary: 호반건설 관련 유사 기사 1건이 수집됨. 대표 기사: 호반건설, 인천 검단 가현구역 사업 참여 공식화…“새 집행부와 신속 추진” - 매일경제
+
+https://news.google.com/rss/articles/CBMickFVX3lxTE05LUNYM2tnc1J3QldqNER1OXJLaWMwXzNoWUJtelh6WDRfeWR2a2hBM3FCWXpTX2wzOG5MUlJVMU15enE4UGk2dGxnZVVzQTJlcEVCYlZaZWRoV1lCbnJTRzFETnhEWnJkQU5BS242bXNPZw?oc=5
+
+## 한화 - 한화오션, 22년 만에 중형 가스운반선 2척 수주 - LG헬로비전
+- Category: 수주
+- Sentiment: 긍정
+- Importance: 3 / 5
+- Related articles: 1
+- Summary: 한화 관련 유사 기사 1건이 수집됨. 대표 기사: 한화오션, 22년 만에 중형 가스운반선 2척 수주 - LG헬로비전
+
+https://news.google.com/rss/articles/CBMickFVX3lxTE11Tm0weHYzS21wUUVKNEZhNnRnUnZBZHlaaWc1bU5EVFdoM1A5aUFjN1hFajhFaVZBVmtVaS1fQjZhOVNHR2d0QWlwWkdqUFNzd0NuaXcxQVVKWll6Rno3ek1qT3ZTNl9SZUpyaHpxcERNQdIBdkFVX3lxTFBlOG9DNnBuTzRMd3dPZTlEbk5sRi1KY1J5dUI3Q1U5LUlHbGJVSHhIdFl0RjkzUTN1QkZCc01PSjlZdWFQNHRXS21kTkJsNXEtT1c1SjlxTDZUdVNNNFdBa1hzSHhOM3NOYUZKTF81YmRyWlpFaVE?oc=5
+
+## 한화 - 한화 건설부문, 데이터센터 수주 확대 나선다…전력·냉각 기술 강화 - m.thepowernews.co.kr
+- Category: 수주
+- Sentiment: 긍정
+- Importance: 3 / 5
+- Related articles: 1
+- Summary: 한화 관련 유사 기사 1건이 수집됨. 대표 기사: 한화 건설부문, 데이터센터 수주 확대 나선다…전력·냉각 기술 강화 - m.thepowernews.co.kr
+
+https://news.google.com/rss/articles/CBMifkFVX3lxTFBYNDdNTlNiYzFxQVYtTllWdmM0Zi1CaGZNVHNUZ1VERlVGMWFYS1RaUDQweDdMSHVSUmZldFpFSHAxay1CRm1vaG1lckVWdGZRUThUMzZrMlBUWEpKcUFMUEhuelpMSmFiZkNMY3lhalRnUUpHNGVNX3UyNVlyUQ?oc=5
+
+## 한화 - 한화오션, 4만5000㎥급 가스운반선 2척 수주...22년 만에 중형선 시장 복귀 - 코리아리포트
+- Category: 수주
+- Sentiment: 긍정
+- Importance: 3 / 5
+- Related articles: 1
+- Summary: 한화 관련 유사 기사 1건이 수집됨. 대표 기사: 한화오션, 4만5000㎥급 가스운반선 2척 수주...22년 만에 중형선 시장 복귀 - 코리아리포트
+
+https://news.google.com/rss/articles/CBMicEFVX3lxTE1INFlCZG5kdFhFQ1V3WUFBOWVQYkIyRHhIaUQzb3Q1Y0NCYjQ2YWdFLThVajA2ZXYxRmx5MEo0cU9BVXJnSkR0dEdxV2ZXS0RmYjZQY0Rvb1hqTFNiM1Nwc2V3dkJ5aHVVcUVXOFVnUUQ?oc=5
+
+## 한화 - 한화 건설부문, 데이터센터 13개 사업 수행… 시장 공략 강화 - 동아일보
+- Category: 기타
+- Sentiment: 중립
+- Importance: 1 / 5
+- Related articles: 1
+- Summary: 한화 관련 유사 기사 1건이 수집됨. 대표 기사: 한화 건설부문, 데이터센터 13개 사업 수행… 시장 공략 강화 - 동아일보
+
+https://news.google.com/rss/articles/CBMidkFVX3lxTE0tSFJZWkplS1ZBblNHUUhfZVFSOVhYSjVoWUt0QVdsemNwbzZEeTUwamZLLU1VeS1YNUNicGRLdWdZS1l0cHoxQ0wzUGpQNkJSeGl0Q1FlVkM5a2txazMxaDRfZ2pHTVNiNzhGamhwbGczWHJuQmfSAWZBVV95cUxQNzdtbUNTbVBLMjBleHU5Ujl4dzJjS0FBZEtONFZxeW1TTzNFd3NOT2RteGJmQlZpcGpYM0Z0eWZYVkRFaktEaDdJRWN4cjduaHZjbXdRXzRXVXhfWExOSzJySjlfMlE?oc=5
+
+## HDC현대산업개발 - 강민석의 IPARK현대산업개발, ‘의정부역 센트럴 아이파크 2단지’ 내년 1월 공급 - 팍스경제TV
+- Category: 기타
+- Sentiment: 긍정
+- Importance: 1 / 5
+- Related articles: 1
+- Summary: HDC현대산업개발 관련 유사 기사 1건이 수집됨. 대표 기사: 강민석의 IPARK현대산업개발, ‘의정부역 센트럴 아이파크 2단지’ 내년 1월 공급 - 팍스경제TV
+
+https://news.google.com/rss/articles/CBMiaEFVX3lxTE1KNDBCeGRYc2o0X3JJdXNMNHBiMW0ycjBPTVc5UWZXUXVIZUVpZzV2b2VrT0ZTc1VOazhIRC1nZXA2V1lEXzJCVTNVeElrdjZBTWZNQ1EzMHBuNndpQ21NLW1FYXRoWXRw?oc=5
+
+## HDC현대산업개발 - IPARK현대산업개발, '의정부역 센트럴 아이파크 2단지' 1월 분양 - 머니투데이
+- Category: 분양
+- Sentiment: 긍정
+- Importance: 3 / 5
+- Related articles: 1
+- Summary: HDC현대산업개발 관련 유사 기사 1건이 수집됨. 대표 기사: IPARK현대산업개발, '의정부역 센트럴 아이파크 2단지' 1월 분양 - 머니투데이
+
+https://news.google.com/rss/articles/CBMiakFVX3lxTE5oZml1Zzc0ajAtT2pPWkRXSDJlOWpWSEdxNDNNRkstNUxjN2RRSk0tTUdHeUxJYlVFdERUb0VXdjlMZTh1dHhCRTZUZEFoc3U0WkFFM1lIZDl1T1M0a2kzaDdfZDdRVFNDZHfSAW9BVV95cUxPRXdUcWtTRWV6R3JnVHRYOXdjMXpXbXBwQjFLV0Y4Wm5fWEp2RUZVZWNWU2JJYlVzQ0E1ZUl1VzczeHl6c1dWSHBZa2FsNk9Ta2Q0bDMwc0lRRG8xQW90amR3aERWeUVJVHdyUFpVd00?oc=5
+
+## SK에코플랜트 - 경쟁 사라진 재건축 수주전, '선별 수주'냐 '담합'이냐... 공정위, 건설사 9곳 조사 - 법률방송뉴스
+- Category: 수주
+- Sentiment: 긍정
+- Importance: 5 / 5
+- Related articles: 1
+- Summary: SK에코플랜트 관련 유사 기사 1건이 수집됨. 대표 기사: 경쟁 사라진 재건축 수주전, '선별 수주'냐 '담합'이냐... 공정위, 건설사 9곳 조사 - 법률방송뉴스
+
+https://news.google.com/rss/articles/CBMiZEFVX3lxTE1Jc1E4M3dnUEZYTk5zZ3hCTUo3RndhdU93TWRkYnBiVWgxM2RkN0VtTHh1STBUTW1sRkJCR2xOZTBlZXlLT1cwaUd3b1hueFFkYXVNQkd5N2x1TGxISUlCWGNSY2E?oc=5
+
+## SK에코플랜트 - 중앙대 건설대학원, 2027년 글로벌건설CEO과정 교육생 모집 - 대한전문건설신문
+- Category: 기타
+- Sentiment: 중립
+- Importance: 1 / 5
+- Related articles: 1
+- Summary: SK에코플랜트 관련 유사 기사 1건이 수집됨. 대표 기사: 중앙대 건설대학원, 2027년 글로벌건설CEO과정 교육생 모집 - 대한전문건설신문
+
+https://news.google.com/rss/articles/CBMiaEFVX3lxTFAzRk9nLW5ZZFotSThEekdXVjZHQTRmZmFjekF1WWVadWYyR2x6ZjlzX2l3UVpBUDZEYmdFYTl3YTFyc0c3TDJ2T21EU1A0dWdodUxxWWwtWkV4emU5a0hDaFl3WkpQWjI30gFsQVVfeXFMTWVyQkVoS1NtVWNITHpMYWdXV3pVNUVMenM2dHpRQU9xWDJQM1NGMVdhY0ZNNzVsWWpyVVFCYUVKOXlCOVhvZTZFODVzODZVdUZuSjF0aTNyT1FZaGVDYjRlNU1kX21NM2FwX2NT?oc=5
+
+## SK에코플랜트 - [종목 브리핑] SK, SK에코플랜트 교부금 2027년 2월 22일 지급 예정 - 비건뉴스
+- Category: 해외사업
+- Sentiment: 중립
+- Importance: 1 / 5
+- Related articles: 1
+- Summary: SK에코플랜트 관련 유사 기사 1건이 수집됨. 대표 기사: [종목 브리핑] SK, SK에코플랜트 교부금 2027년 2월 22일 지급 예정 - 비건뉴스
+
+https://news.google.com/rss/articles/CBMiZkFVX3lxTE5JN3I1ZVRtc3JETnVhaFlvVXpPd3E4SEFud3ExTWhWX0xJRmdPekxhVUZ5SXdrdnFLZVJ3dEhEVVZJTjlIMXZuVk4wREpBemJqdzZvSFZuMkZGTmc5eXBDekFVRDUzUQ?oc=5
+
+## 롯데건설 - [단독] 부산 대연3구역 IPARK현대산업개발, 퇴출 위기 때 내건 약속은 어디로…1,839억 원 증액 논란 - https://www.ppss.kr/
+- Category: 기타
+- Sentiment: 긍정
+- Importance: 1 / 5
+- Related articles: 1
+- Summary: 롯데건설 관련 유사 기사 1건이 수집됨. 대표 기사: [단독] 부산 대연3구역 IPARK현대산업개발, 퇴출 위기 때 내건 약속은 어디로…1,839억 원 증액 논란 - https://www.ppss.kr/
+
+https://news.google.com/rss/articles/CBMiZEFVX3lxTFA3N3VmMEVJRkd3RjlvcnpfTDNxOGRFc25sMjR6MktUXzNqSzczU0ZiR01EQ1ljaHRmRFh0VndTTGx3U0pGWUdOeWdvTU1mMDlCVG5fdVgwRm9kWU1NTG9LZ05NSlo?oc=5
+
+## 롯데건설 - 롯데건설, 입주민과 함께한 클래식의 밤…송년 음악회 성료 - 브릿지경제
+- Category: 분양
+- Sentiment: 중립
+- Importance: 1 / 5
+- Related articles: 1
+- Summary: 롯데건설 관련 유사 기사 1건이 수집됨. 대표 기사: 롯데건설, 입주민과 함께한 클래식의 밤…송년 음악회 성료 - 브릿지경제
+
+https://news.google.com/rss/articles/CBMiWkFVX3lxTE9OeG1UVnFIMGhVQnp3U21lSWZoWVc5a21JYXlCaXBuUDZZbXNUMWVOcHk1M3NpSU52VXQ1TktfeVpRcFloMnBnVDhqVFFCY1A5bHR1V3RCSGszdw?oc=5
+
+## 포스코이앤씨 - 중앙대 건설대학원, 2027년 글로벌건설CEO과정 교육생 모집 - 대한전문건설신문
+- Category: 기타
+- Sentiment: 중립
+- Importance: 1 / 5
+- Related articles: 1
+- Summary: 포스코이앤씨 관련 유사 기사 1건이 수집됨. 대표 기사: 중앙대 건설대학원, 2027년 글로벌건설CEO과정 교육생 모집 - 대한전문건설신문
+
+https://news.google.com/rss/articles/CBMiaEFVX3lxTFAzRk9nLW5ZZFotSThEekdXVjZHQTRmZmFjekF1WWVadWYyR2x6ZjlzX2l3UVpBUDZEYmdFYTl3YTFyc0c3TDJ2T21EU1A0dWdodUxxWWwtWkV4emU5a0hDaFl3WkpQWjI30gFsQVVfeXFMTWVyQkVoS1NtVWNITHpMYWdXV3pVNUVMenM2dHpRQU9xWDJQM1NGMVdhY0ZNNzVsWWpyVVFCYUVKOXlCOVhvZTZFODVzODZVdUZuSjF0aTNyT1FZaGVDYjRlNU1kX21NM2FwX2NT?oc=5
+
+## 포스코이앤씨 - 한중일, 탄소중립 넘어 자연회복·순환경제 협력 나선다 - 식약일보
+- Category: ESG
+- Sentiment: 중립
+- Importance: 1 / 5
+- Related articles: 1
+- Summary: 포스코이앤씨 관련 유사 기사 1건이 수집됨. 대표 기사: 한중일, 탄소중립 넘어 자연회복·순환경제 협력 나선다 - 식약일보
+
+https://news.google.com/rss/articles/CBMiQEFVX3lxTFBFcUJqM3VJcGtpTUZRbHlqUkFnbEJQT1N5eW92MEVjMkdUZTRJdURjSFl3dHdtaTFiNkQ4Y0RITHg?oc=5
+
+## 포스코이앤씨 - ‘트리플코어’ 내건 장인화 포스코 회장, 연임 도전…잇따른 중대재해 변수 - Howl.Link
+- Category: 안전사고
+- Sentiment: 부정
+- Importance: 5 / 5
+- Related articles: 1
+- Summary: 포스코이앤씨 관련 유사 기사 1건이 수집됨. 대표 기사: ‘트리플코어’ 내건 장인화 포스코 회장, 연임 도전…잇따른 중대재해 변수 - Howl.Link
+
+https://news.google.com/rss/articles/CBMiO0FVX3lxTE96VEMxbUVvb0FQVm9haGNYLTBkTDVRd0pfNkp5c1BONEtPTG5hS2FlRXBiTVdaaTVUckxV?oc=5
+
+## 포스코이앤씨 - 한·중·일 환경산업 협력 확대…탄소·자연·자원 통합 대응 - 에너지신문
+- Category: ESG
+- Sentiment: 중립
+- Importance: 1 / 5
+- Related articles: 1
+- Summary: 포스코이앤씨 관련 유사 기사 1건이 수집됨. 대표 기사: 한·중·일 환경산업 협력 확대…탄소·자연·자원 통합 대응 - 에너지신문
+
+https://news.google.com/rss/articles/CBMickFVX3lxTFBxT3djb05ZcU45QlY2YXY2VHJ5UzJkcUNnR18zNHp3aHRxbnhLbmRDN19IMUpES3FELUNuR0dlMmRRNEo2aFRsdi1wOE5oQ21TUGRObEotQllGdFJxT0FwUVNNUlVOY2lONVQwdjZaYW00QQ?oc=5
+
+## 포스코이앤씨 - 김명준 포스코이앤씨 서부사업단장, 건축문화 기술혁신 공로 '전북특별자치도 인물대상' 수상 - 국제뉴스
+- Category: 연구개발·기술
+- Sentiment: 중립
+- Importance: 3 / 5
+- Related articles: 1
+- Summary: 포스코이앤씨 관련 유사 기사 1건이 수집됨. 대표 기사: 김명준 포스코이앤씨 서부사업단장, 건축문화 기술혁신 공로 '전북특별자치도 인물대상' 수상 - 국제뉴스
+
+https://news.google.com/rss/articles/CBMibkFVX3lxTE5Tb1NhRXlYTkt5ZEp4R0Jvb3l3cjV5ZHcyQmYtU25RQWNyTjY0OWJvaVFETURzMUh6anBCakFIaWNyaWdGRU5hRldQcURTZWhtT2oxblhlRGgtQ1hNWldtVW8wYWZDNFhyeWpBT2FB?oc=5
+
+## 현대엔지니어링 - 힐스테이트 울산역리버포레, 견본주택 개관…분양 돌입 - 경상일보
+- Category: 분양
+- Sentiment: 중립
+- Importance: 3 / 5
+- Related articles: 1
+- Summary: 현대엔지니어링 관련 유사 기사 1건이 수집됨. 대표 기사: 힐스테이트 울산역리버포레, 견본주택 개관…분양 돌입 - 경상일보
+
+https://news.google.com/rss/articles/CBMibEFVX3lxTFA2Nm15SU1XSGR3UHBPWlEzd1FzSmdZQi1rNVpiMldpc29KUk9QRTl2MHFOZVlzRGFUSHNEWFgtT1R1aHg3ZEhzWEFITGNBWS13cjMwa0FfS0FEZDhqYVBHcEFMdTh0U2pzWS1kRA?oc=5
+
+## 현대엔지니어링 - 현대엔지니어링, ‘힐스테이트 울산역리버포레’ 오는 18일 견본주택 오픈 - 헤럴드경제
+- Category: 분양
+- Sentiment: 중립
+- Importance: 1 / 5
+- Related articles: 1
+- Summary: 현대엔지니어링 관련 유사 기사 1건이 수집됨. 대표 기사: 현대엔지니어링, ‘힐스테이트 울산역리버포레’ 오는 18일 견본주택 오픈 - 헤럴드경제
+
+https://news.google.com/rss/articles/CBMiVkFVX3lxTE1PMXJrTkxuNlRDdU5uNDRSZkRaS0Z3Q2pmcmZzaVB2Yk9QeUdad1ZMOFRSOGxaVHBWcEQ5TnM1OUU4Z0F0T004VGhrQUFPN3RYbU9vX3ZB?oc=5
+
+## 현대엔지니어링 - 현대엔지니어링, 힐스테이트 울산역리버포레 견본주택 18일 개관 - 뉴스락
+- Category: 분양
+- Sentiment: 중립
+- Importance: 1 / 5
+- Related articles: 1
+- Summary: 현대엔지니어링 관련 유사 기사 1건이 수집됨. 대표 기사: 현대엔지니어링, 힐스테이트 울산역리버포레 견본주택 18일 개관 - 뉴스락
+
+https://news.google.com/rss/articles/CBMibEFVX3lxTE5PajhfUVIxN2tBaDNKRDNRQm5WSnhIQ1EzTUpXbTh6NndyQlY1M3dhUG10NkgzaXpzYjExbVRnYUIxVmdjUnVncVpWVkhmV29PbnV6WjFUNGZvRUZXb2d4b0xIeUh3VHp1Yng5eg?oc=5
+
+## 현대엔지니어링 - KTX울산역세권 첫 힐스테이트 분양 - 울산제일일보
+- Category: 분양
+- Sentiment: 중립
+- Importance: 3 / 5
+- Related articles: 1
+- Summary: 현대엔지니어링 관련 유사 기사 1건이 수집됨. 대표 기사: KTX울산역세권 첫 힐스테이트 분양 - 울산제일일보
+
+https://news.google.com/rss/articles/CBMiZkFVX3lxTE4xTU9OM0Q1ek5xcXE1cmdIWHcwU3JYNXd6YmdjWFRzOEZoS2p0UFRXcDU2Zl9CX1BuZUdHY3VxRmtqeHVrRUl5dUp1bkQzMHBpYkxDNVhmd01PV1RSOW1RQ2lKdjJsUQ?oc=5
+
+## 현대엔지니어링 - [건설업계 동향] 현대엔지니어링ㆍIPARK현대산업개발ㆍ쌍용건설 (12.17) - 위클리오늘
+- Category: 기타
+- Sentiment: 긍정
+- Importance: 1 / 5
+- Related articles: 1
+- Summary: 현대엔지니어링 관련 유사 기사 1건이 수집됨. 대표 기사: [건설업계 동향] 현대엔지니어링ㆍIPARK현대산업개발ㆍ쌍용건설 (12.17) - 위클리오늘
+
+https://news.google.com/rss/articles/CBMib0FVX3lxTE5rTlBXVi1uNFB4dHRzdWNiamdpM0RzanNrQzBYbU92U3d2dWZKWF84U0lsRkZmbVB1eF9GaWlKd004TTcwRm0wR3dyRkd5aEY5MGdiTTlvZDNoeFJxNXlicGl1aEFURDJLVk0tY3Zzdw?oc=5
+
+## 현대엔지니어링 - 현대엔지니어링, 건설신기술 확보·안전경영 강화…에너지 사업 확대 - 웹이코노미
+- Category: 안전사고
+- Sentiment: 긍정
+- Importance: 3 / 5
+- Related articles: 1
+- Summary: 현대엔지니어링 관련 유사 기사 1건이 수집됨. 대표 기사: 현대엔지니어링, 건설신기술 확보·안전경영 강화…에너지 사업 확대 - 웹이코노미
+
+https://news.google.com/rss/articles/CBMickFVX3lxTE1sNHpxQWRPcXZwazRBVURXejROQnpQV016Q2hBX2dvaTRRbXdRbGFVNHQyTmJiYlFfaXg1Q2tCZ3RaS0dGWmZJX0dPQV9TYmR0LWF2aVlvTTl5X0JKVWY3dm5wbjFmc1JzOGFpX0pIQ0lRdw?oc=5
+
+## DL이앤씨 - DL이앤씨 노조 “사측, 의미 없는 말만 장황하게”…24일까지 재답변 요구 - 쿠키뉴스
+- Category: 기타
+- Sentiment: 중립
+- Importance: 5 / 5
+- Related articles: 1
+- Summary: DL이앤씨 관련 유사 기사 1건이 수집됨. 대표 기사: DL이앤씨 노조 “사측, 의미 없는 말만 장황하게”…24일까지 재답변 요구 - 쿠키뉴스
+
+https://news.google.com/rss/articles/CBMiY0FVX3lxTE1VcnlVQWxDNXNiY0t2bE91NnpNMEFzeDBfLTZwVWNNUV9JcGpnWC1SQkp0QTlwME15NU4tTDNUdnJ3RFQzc2VpbklLeWZYdm83bHM4SVI4Y3pzd2RBRmV5eUUwNA?oc=5
+
+## DL이앤씨 - 건설사 ESG 성적표, 안전관리 따라 희비 - 대한전문건설신문
+- Category: 안전사고
+- Sentiment: 긍정
+- Importance: 3 / 5
+- Related articles: 1
+- Summary: DL이앤씨 관련 유사 기사 1건이 수집됨. 대표 기사: 건설사 ESG 성적표, 안전관리 따라 희비 - 대한전문건설신문
+
+https://news.google.com/rss/articles/CBMiaEFVX3lxTE5LSWtkUllWbTAwSHh2bzdBeE1GWTJ2Tm94aUM0Mnk5TUc2N0k3SmVULVV2WVBQN0FTQXZycEEwd1V5dEY0ZjZrdjBITXBEM2phYldGT0xZYjJmekdvUWM5UXBMOVNSQ0t00gFsQVVfeXFMTUlKcEVYbVY2QllnN0Z4S1A5M2ptVWVsdE1GRjg2VElPQlJSaGtPQ2Uybk93RC1iY3RxN3E1QXQtTUNkanRwYVVfaXVna2l2N3FNcUpsQWk5d081UmNUNnNtTklGWUpfaGxZWEh4?oc=5
+
+## DL이앤씨 - 고개 숙였던 재계 오너들…이해욱 DL그룹 회장만 '침묵' - 파이낸셜포스트
+- Category: 기타
+- Sentiment: 중립
+- Importance: 1 / 5
+- Related articles: 1
+- Summary: DL이앤씨 관련 유사 기사 1건이 수집됨. 대표 기사: 고개 숙였던 재계 오너들…이해욱 DL그룹 회장만 '침묵' - 파이낸셜포스트
+
+https://news.google.com/rss/articles/CBMidEFVX3lxTE1QZ0FQTEYzNHNGRmRFb2QtUWxnYURGM3g0N0NsR3NHWERoMUxXaDI2bFlta2VyWHlabzlCQVVRbXYweVBQd2tBMUFqZnE4R3c1c1hYZUY2R3hEZmdvcmF4dXBxS0FxdmRrNnNYX05jR2M3OWZJ?oc=5
+
+## DL이앤씨 - DL이앤씨 노조, 5대 요구 회사 회신에 '유명무실'...24일까지 재답변 촉구 - 청년일보
+- Category: 기타
+- Sentiment: 중립
+- Importance: 5 / 5
+- Related articles: 1
+- Summary: DL이앤씨 관련 유사 기사 1건이 수집됨. 대표 기사: DL이앤씨 노조, 5대 요구 회사 회신에 '유명무실'...24일까지 재답변 촉구 - 청년일보
+
+https://news.google.com/rss/articles/CBMiYkFVX3lxTE5PME40U1pHRGJhdFRRdDY2d0dEMDB6SHp0NHJIWTRSNnlIdkxtWlRHbWp3QnI0bU1JcE4ySG81X2xXN2NyenVad002NXpvTlBzRGdhNkRoRTd4WFZEWmJMSkxR?oc=5
+
+## DL이앤씨 - [PF 인사이드] DL이앤씨, 홈플러스 울산점 매각 순항…재무적 파급은 - Daum
+- Category: 인사·조직
+- Sentiment: 중립
+- Importance: 1 / 5
+- Related articles: 1
+- Summary: DL이앤씨 관련 유사 기사 1건이 수집됨. 대표 기사: [PF 인사이드] DL이앤씨, 홈플러스 울산점 매각 순항…재무적 파급은 - Daum
+
+https://news.google.com/rss/articles/CBMiRkFVX3lxTE8tYV9pWlVVc0F0RS1VYUVwTTYtSWh6WG5ueXdfZk0ycGdXaV9PczMtTF9keS12R1pnOU90UDdTUWFGUkdOSlE?oc=5
+
+## DL이앤씨 - 이자 부담에 한발 물러선 상대원2구역… DL이앤씨 해지 안건 제외 - 머니투데이
+- Category: 기타
+- Sentiment: 중립
+- Importance: 1 / 5
+- Related articles: 1
+- Summary: DL이앤씨 관련 유사 기사 1건이 수집됨. 대표 기사: 이자 부담에 한발 물러선 상대원2구역… DL이앤씨 해지 안건 제외 - 머니투데이
+
+https://news.google.com/rss/articles/CBMiakFVX3lxTFA0MVRQbGdQSDF0OHRDekVVLTJJTjk2cEFySlBydjd6TGtCTUxOa2VVUFhRMmNmLU9GbkR0OXk3eENaMm1TcUhtMlUzemV4ZkFrU0Q3emthVmR0QVZHbHZncXRhamx2Ynk2eGfSAW9BVV95cUxNRGF3TkZYUGVJOTZuRnhwVGhoSlhKQmltUVJiNHA0TVYtdHJkREwxTFNQdmhXOWRxLTlQVkQwNlJmeFdlamR5c2tVQlJIdnFxWkFRQ1hzMnpWN2R2YWZsWHNtRjhrVDMybk5tTjBsazA?oc=5
+
+## 대우건설 - 대우건설, 수출용 신형연구로 원자로 건물축조 완료 - 대한경제
+- Category: 연구개발·기술
+- Sentiment: 중립
+- Importance: 5 / 5
+- Related articles: 1
+- Summary: 대우건설 관련 유사 기사 1건이 수집됨. 대표 기사: 대우건설, 수출용 신형연구로 원자로 건물축조 완료 - 대한경제
+
+https://news.google.com/rss/articles/CBMidEFVX3lxTE1SMDhoZHcxTGJfLWNqNDhLb0pXUDh1M2RRYjRjdUI2YzNIVzB2U0NGekMtV1NHcUlFYlFnSTlRcklCeFV0ZTUzc3B4UnF1bkpaOWkydFhkRlpJUGN4enJueHpNbkNEcDFSYUVwRmZ4TEZOdjhL?oc=5
+
+## 대우건설 - 대우건설, 수출용 신형연구로 원자로 건물 완공 - 국토일보
+- Category: 연구개발·기술
+- Sentiment: 중립
+- Importance: 1 / 5
+- Related articles: 1
+- Summary: 대우건설 관련 유사 기사 1건이 수집됨. 대표 기사: 대우건설, 수출용 신형연구로 원자로 건물 완공 - 국토일보
+
+https://news.google.com/rss/articles/CBMiZEFVX3lxTFBNOTJnbF9NQTBhRjk4RkN5X2FyaUZZZzBhNkRNWGp5MGNxT0pzQTFidkJVdFpoWU1rdldlSnhaN0w2eXNWcjVRbDM1RDJWb1lMeHV5WU9xUkpSZEU0aF85WDFlOFA?oc=5
+
+## 대우건설 - 대우건설, 기장 연구용원자로 건물 축조 완료…원자력 사업 역량 강화 - 녹색경제신문
+- Category: 연구개발·기술
+- Sentiment: 중립
+- Importance: 5 / 5
+- Related articles: 1
+- Summary: 대우건설 관련 유사 기사 1건이 수집됨. 대표 기사: 대우건설, 기장 연구용원자로 건물 축조 완료…원자력 사업 역량 강화 - 녹색경제신문
+
+https://news.google.com/rss/articles/CBMiaEFVX3lxTE5YTGdZbVltbmZXenE0R1RRMUdUbVU1bkUyOXJ1YWdTMy12aWlUSmd2elZfc3dBZWJEcmdqSktDZlI5SWFrTW9qS3A1T1NxTTJpMm84VXlIR1BKRy1kOG1CY3UyZkMtQ3Fi?oc=5
+
+## 대우건설 - 대우건설, 기장 연구로 원자로 건물 축조 완료 - 코리아리포트
+- Category: 연구개발·기술
+- Sentiment: 중립
+- Importance: 5 / 5
+- Related articles: 1
+- Summary: 대우건설 관련 유사 기사 1건이 수집됨. 대표 기사: 대우건설, 기장 연구로 원자로 건물 축조 완료 - 코리아리포트
+
+https://news.google.com/rss/articles/CBMicEFVX3lxTFBOUkJtU3ZKUnJZX3BNVnNvY211clp3OFR3N2oxaG1FY0FMYlU2TlNqOXlYRklyakJCa3F0VzJxY1J2ZmxFVzdyMjlueVZYbUVIYzU1V21hVF9JZjE4SzFITjk5Wm9KQ0FXZDhSSTZ3R1M?oc=5
+
+## 대우건설 - 대우건설, ‘기장연구로’ 핵심 건설공정 마무리 - 인사이트N파워
+- Category: 연구개발·기술
+- Sentiment: 중립
+- Importance: 1 / 5
+- Related articles: 1
+- Summary: 대우건설 관련 유사 기사 1건이 수집됨. 대표 기사: 대우건설, ‘기장연구로’ 핵심 건설공정 마무리 - 인사이트N파워
+
+https://news.google.com/rss/articles/CBMiZkFVX3lxTE5vZVAtby13RDdUbEoxeHpuRG95bDNzbDg0TVVTN0trem10eExEVng3NE9QaXZtTEpia05ZUFJLM09lXzFOVE1pSDA5OUpVc2FsZVJCNWNPQlBKUkZMaUlJcHZ5M2tOQQ?oc=5
+
+## 현대건설 - 현대건설, 전문가 연계한 입주민 문화예술 활동 지원…이웃 간 '교류·소통' 확대 - 백세시대
+- Category: 분양
+- Sentiment: 중립
+- Importance: 1 / 5
+- Related articles: 1
+- Summary: 현대건설 관련 유사 기사 1건이 수집됨. 대표 기사: 현대건설, 전문가 연계한 입주민 문화예술 활동 지원…이웃 간 '교류·소통' 확대 - 백세시대
+
+https://news.google.com/rss/articles/CBMia0FVX3lxTFBvb3lMakpldHVON3N4Skxoclh0UlRNRDVMTDVjYlB0SWdpbjI0TkVzaXhqNmI3eDJVOVp1cTJueE9fWHYwV0NueVdpY043OF9IUG5XLS1UQ2dnMVlhUlVWSDVmYUt6RHBFVlQw?oc=5
+
+## 현대건설 - 현대건설, 복정역 역세권 ‘힐스테이트 송파더그리드’ 공급 - 서울경제TV
+- Category: 기타
+- Sentiment: 중립
+- Importance: 1 / 5
+- Related articles: 1
+- Summary: 현대건설 관련 유사 기사 1건이 수집됨. 대표 기사: 현대건설, 복정역 역세권 ‘힐스테이트 송파더그리드’ 공급 - 서울경제TV
+
+https://news.google.com/rss/articles/CBMiZEFVX3lxTE1ya1luOWZWd3l6ZXAzQlJuY3hxRlFiTldLVkZrWnlPMnJLQjdURWlzbHYtYmp6WEtzeXVHVGltbWlHRWhxaTBDeE5ieldIanpTclBlSm95elpweE82azJZYmMzQkw?oc=5
+
+## 현대건설 - 美·우즈벡 SMR 협약…현대건설·두산 '300MW 2기' 수혜 정조준 - 한국신용신문
+- Category: 기타
+- Sentiment: 중립
+- Importance: 5 / 5
+- Related articles: 1
+- Summary: 현대건설 관련 유사 기사 1건이 수집됨. 대표 기사: 美·우즈벡 SMR 협약…현대건설·두산 '300MW 2기' 수혜 정조준 - 한국신용신문
+
+https://news.google.com/rss/articles/CBMia0FVX3lxTFA2cTRjNEVlR3MwQS1sdmlhZTd5ZGUxSWktMWpSRWIwcXJsdXpxeVI1RTFQem1MaG1BLXpiTlZYZHdmenlxbk40V0p2amR2R0R1SVZ5dUNYa0ZCb21fQ2FPZW5sWUhRNXdnMHNR?oc=5
+
+## 현대건설 - 현대건설, 입주민 공동 창작 프로젝트로 단편영화 완성 - 한국주택경제신문
+- Category: 분양
+- Sentiment: 중립
+- Importance: 1 / 5
+- Related articles: 1
+- Summary: 현대건설 관련 유사 기사 1건이 수집됨. 대표 기사: 현대건설, 입주민 공동 창작 프로젝트로 단편영화 완성 - 한국주택경제신문
+
+https://news.google.com/rss/articles/CBMiaEFVX3lxTE82NUU2M2l6cjRmMWxYcGJNamFkXzQ2TVFiUGpMRUs2d2hfTTM5Nk1SZmw5MHd5MTJ1aTlqUGZtRWxhc0hEQ1BhaWNSaUpzMlItc0lNMGZUZUp1LVdTRHhmVV9jQTlTSXlr?oc=5
+
+## 현대건설 - 현대건설, 대표와 동일 직급된 연구원장 '부사장 승진'…방점은 '수주' - FETV
+- Category: 수주
+- Sentiment: 긍정
+- Importance: 3 / 5
+- Related articles: 1
+- Summary: 현대건설 관련 유사 기사 1건이 수집됨. 대표 기사: 현대건설, 대표와 동일 직급된 연구원장 '부사장 승진'…방점은 '수주' - FETV
+
+https://news.google.com/rss/articles/CBMiaEFVX3lxTE1CNFZtaFRlZUFRQTVfWWwtYlphNDFGdVZDNGhpNW0wbHVzSnhXV2xEaWdhQkhLQWhMSmNpOF9sTTBfci1jMVRRMlBDOUhSYnJNdFA1ak1JcWFybnc2aFNjX1g4TjBRcXcw?oc=5
+
+## 현대건설 - [초점] 현대건설, 도시정비 수주 15조원 돌파 눈앞…2위 삼성물산 맹추격 - 뉴스워치
+- Category: 수주
+- Sentiment: 긍정
+- Importance: 5 / 5
+- Related articles: 1
+- Summary: 현대건설 관련 유사 기사 1건이 수집됨. 대표 기사: [초점] 현대건설, 도시정비 수주 15조원 돌파 눈앞…2위 삼성물산 맹추격 - 뉴스워치
+
+https://news.google.com/rss/articles/CBMiakFVX3lxTE1TS2FzRVJWRmxORm9UUVhrN1UxMmxMWXdyWG9hdnFubUhuT1NYdjMydjhQZm96RVRYa3BuRVAtRUxaSGtpa3k1Xzg2OUJwLWhSeFE1MTlUS3k5aVlpd2t1U3hPWEZncUEwcHc?oc=5
+
+## 현대건설 - 대우건설·현대건설·GS건설, 기장 연구용원자로 건물 축조 완료…내년 12월 준공 - 동아일보
+- Category: 연구개발·기술
+- Sentiment: 중립
+- Importance: 5 / 5
+- Related articles: 1
+- Summary: 현대건설 관련 유사 기사 1건이 수집됨. 대표 기사: 대우건설·현대건설·GS건설, 기장 연구용원자로 건물 축조 완료…내년 12월 준공 - 동아일보
+
+https://news.google.com/rss/articles/CBMidkFVX3lxTE05cm1uM3V1czVzdWFuLWRFRkJPVDJwOXBiV1RTV25rd0k5TmNFM0VLdXBIU1owZG94S3B6NzNlcDNfcG5CZ2pKYl9xc2YzaWVKcVFnMWRWQ0ZmaDRWOHd6UFJQRUl2d3U5bzZLQzlzV1RMVmNuQ3fSAWZBVV95cUxNSWRmN1Fyc29pbjU0Y1VEVTdXRmh2eUhTR3VfTkdWRUdpWTFUSC11SGh2dHpYNjJiNWtlTXA0S1JWSGxtVU5kR29xZEtNNWhtVmZaTnM2MnZjSzFDNGtWWHRVVGNCM0E?oc=5
+
+## 현대건설 - 팀코리아 주춤한 사이 현대건설·삼성물산·두산, 유럽 원전 진출 확대 - ESG경제
+- Category: ESG
+- Sentiment: 긍정
+- Importance: 3 / 5
+- Related articles: 1
+- Summary: 현대건설 관련 유사 기사 1건이 수집됨. 대표 기사: 팀코리아 주춤한 사이 현대건설·삼성물산·두산, 유럽 원전 진출 확대 - ESG경제
+
+https://news.google.com/rss/articles/CBMibEFVX3lxTE9aNDFLZzdybUhNZTNLRVFJV0Z1UWVlakJPZGJzaXRzUXR4VnpmcmxGdmprTDZGZno5UUdhcVB2cXRvX0tuMWEyRkc2dFhFMm5BQ05maUZLaUl2M01XZlJKV3VnVzNSOU4zVVNKaA?oc=5
+
+## 현대건설 - 현대건설, 입주민과 단편영화 제작…영화제 출품 추진 - 코리아리포트
+- Category: 분양
+- Sentiment: 중립
+- Importance: 1 / 5
+- Related articles: 1
+- Summary: 현대건설 관련 유사 기사 1건이 수집됨. 대표 기사: 현대건설, 입주민과 단편영화 제작…영화제 출품 추진 - 코리아리포트
+
+https://news.google.com/rss/articles/CBMicEFVX3lxTE90d1hJWTF3ckQ2ajNzUkZXZjhmaGNZQTd1S1R5VVJ5OHZwVF82dzhtSkFjeHAwSU5kei1vbFdUakRFMUd4UkVHdHFZMkNTMFAzWXdxOEQ5Um9jRGVtSEJYUjgySlV3VE1QLXhTWHY5cDE?oc=5
+
+## 현대건설 - 현대건설, 입주민 공동 창작 단편영화 완성…'KODAF' 2년 연속 수상 - 뉴스핌
+- Category: 분양
+- Sentiment: 중립
+- Importance: 1 / 5
+- Related articles: 1
+- Summary: 현대건설 관련 유사 기사 1건이 수집됨. 대표 기사: 현대건설, 입주민 공동 창작 단편영화 완성…'KODAF' 2년 연속 수상 - 뉴스핌
+
+https://news.google.com/rss/articles/CBMiXEFVX3lxTFBkUFJHYURmSlFPNWswVU1xOERiT0RYLXFuT0xMRHBOTmNUOEpON2M3SkJJVEM3TWs0eFBPdzE5TEptUHhBZm5TckZnVlMxR3hEXy1XZmI5Z3BDbTNp?oc=5
+
+## 현대건설 - 현대건설, 홍보실장에 엄도영 상무 - 땅집고
+- Category: 기타
+- Sentiment: 중립
+- Importance: 1 / 5
+- Related articles: 1
+- Summary: 현대건설 관련 유사 기사 1건이 수집됨. 대표 기사: 현대건설, 홍보실장에 엄도영 상무 - 땅집고
+
+https://news.google.com/rss/articles/CBMif0FVX3lxTFB3MHljVDZRNXJrRFFPM0xBOGMxVzExcjkzd0p2b0NIb0JyYWdoVWc5LXUxd3RORzFIVXZYa0M4WTA1Z3RuRGFjaFlncDZESy1GMDJNVHBxVUtJcVRTZEQ1OWpDY1FXUlB1ejZhSk44aTBLcTc0UlZpb1kyYkR1czDSAXNBVV95cUxPUF9BMHdZS3dkWlZBRUNuNTZSVFlITjRDby0ya0dIX2dtZTFqeXNYa1o2bUVxbGtHNmh5MFhNeFZ6SjAtUXdLb1RDNW1ZWThoLUZSaWM3ajRTSGQ4MjZpMHVUVzdMMXM4c1k5YmtzSWdoclkw?oc=5
+
+## 현대건설 - 삼성·현대건설, 수주 신기록 배경엔 ‘단독응찰’ - 한국금융신문
+- Category: 수주
+- Sentiment: 긍정
+- Importance: 3 / 5
+- Related articles: 1
+- Summary: 현대건설 관련 유사 기사 1건이 수집됨. 대표 기사: 삼성·현대건설, 수주 신기록 배경엔 ‘단독응찰’ - 한국금융신문
+
+https://news.google.com/rss/articles/CBMie0FVX3lxTE1DTVlsbWFWV2hCNlQzdVZrbEtPTmxOZVJTQkJIalJybkl2R21CUEsyTHJ6SWJLTHMtVm1WbHE0emdoMUJxYUk5MExsUW1sMHEyN2xybmhnNE8xYUFrU0x0aFc0dTlDVTR5SHZvclRWU0dPWjltT25EZGVxRQ?oc=5
+
+## 삼성물산 - 한국공학한림원 신임 회장에 오세철 삼성물산 고문 - 아이뉴스24
+- Category: 기타
+- Sentiment: 중립
+- Importance: 1 / 5
+- Related articles: 1
+- Summary: 삼성물산 관련 유사 기사 1건이 수집됨. 대표 기사: 한국공학한림원 신임 회장에 오세철 삼성물산 고문 - 아이뉴스24
+
+https://news.google.com/rss/articles/CBMiS0FVX3lxTE9LdDZKWEpfWlRpMlozMFJOYkdfdG9OLUpteUhDZkRBTzZfX20tX3NROTZnalF5QnBSMkRkSXo4VGprTnVrTHNBV0xZaw?oc=5
+
+## 삼성물산 - 美 데이터센터 규제 강화 움직임…국내 건설사 해외 진출 변수되나 - 녹색경제신문
+- Category: 해외사업
+- Sentiment: 중립
+- Importance: 5 / 5
+- Related articles: 1
+- Summary: 삼성물산 관련 유사 기사 1건이 수집됨. 대표 기사: 美 데이터센터 규제 강화 움직임…국내 건설사 해외 진출 변수되나 - 녹색경제신문
+
+https://news.google.com/rss/articles/CBMiaEFVX3lxTFByMmdrNW1mMTVPekl0SzdOVEt3UjNzbDRuMWtDWGRpWXN3Q252TWhYb0pVanFQbnJNSEgyaVhFOTh2dWRlbDdNZVk0Z1EtY3NRWHR6aVFja1MzS2hiZ250dWhoUWZRLWNR?oc=5
+
+## 삼성물산 - 광산구 신가동 재개발 구역, 호남 첫 '래미안' 29일 판가름 - 폴리뉴스 Polinews
+- Category: 재건축·재개발
+- Sentiment: 긍정
+- Importance: 3 / 5
+- Related articles: 1
+- Summary: 삼성물산 관련 유사 기사 1건이 수집됨. 대표 기사: 광산구 신가동 재개발 구역, 호남 첫 '래미안' 29일 판가름 - 폴리뉴스 Polinews
+
+https://news.google.com/rss/articles/CBMibkFVX3lxTFBHdTZjekduWlNhd3B5WG5KNDVmNWdEdllRbV9FWUZKMnJSN3Btbm4wZ0djR1JtYW1jS2ZBbWNoc0J0bmxNcml3ZW8tVmpSR01xQkNSUGxzZXlPTmhZaUg1WEZDZzVnV2hDYjVwdlZn?oc=5
+
+## 삼성물산 - 삼성·현대건설, 수주 신기록 배경엔 ‘단독응찰’ - 한국금융신문
+- Category: 수주
+- Sentiment: 긍정
+- Importance: 3 / 5
+- Related articles: 1
+- Summary: 삼성물산 관련 유사 기사 1건이 수집됨. 대표 기사: 삼성·현대건설, 수주 신기록 배경엔 ‘단독응찰’ - 한국금융신문
+
+https://news.google.com/rss/articles/CBMie0FVX3lxTE1DTVlsbWFWV2hCNlQzdVZrbEtPTmxOZVJTQkJIalJybkl2R21CUEsyTHJ6SWJLTHMtVm1WbHE0emdoMUJxYUk5MExsUW1sMHEyN2xybmhnNE8xYUFrU0x0aFc0dTlDVTR5SHZvclRWU0dPWjltT25EZGVxRQ?oc=5
+
+## 삼성물산 - [초점] 현대건설, 도시정비 수주 15조원 돌파 눈앞…2위 삼성물산 맹추격 - 뉴스워치
+- Category: 수주
+- Sentiment: 긍정
+- Importance: 5 / 5
+- Related articles: 1
+- Summary: 삼성물산 관련 유사 기사 1건이 수집됨. 대표 기사: [초점] 현대건설, 도시정비 수주 15조원 돌파 눈앞…2위 삼성물산 맹추격 - 뉴스워치
+
+https://news.google.com/rss/articles/CBMiakFVX3lxTE1TS2FzRVJWRmxORm9UUVhrN1UxMmxMWXdyWG9hdnFubUhuT1NYdjMydjhQZm96RVRYa3BuRVAtRUxaSGtpa3k1Xzg2OUJwLWhSeFE1MTlUS3k5aVlpd2t1U3hPWEZncUEwcHc?oc=5
+
+## 아이에스동서 - 벌금형 받고도 또 사망사고…아이에스동서 안전관리 도마 위 - 코리아데일리
+- Category: 안전사고
+- Sentiment: 부정
+- Importance: 1 / 5
+- Related articles: 1
+- Summary: 아이에스동서 관련 유사 기사 1건이 수집됨. 대표 기사: 벌금형 받고도 또 사망사고…아이에스동서 안전관리 도마 위 - 코리아데일리
+
 https://news.google.com/rss/articles/CBMicEFVX3lxTFBJcXVWOXV2ZTRvb0NZanduMGtqRGN5Q3dsTnZ2aVoxTEMxSUd3Z3I3bTZKTS1KTTFYMDVDTjBZYUZ4TGpCSGpVMXFuYnJhRFdIMHZHZXJzTWdjaEIzZ2tqQjFYSlJ4RWpIOW9RNmdQQTM?oc=5
 
 ## 아이에스동서 - 사망사고엔 침묵, 농구 성과엔 자화자찬… 권혁운 농구협회장의 두 얼굴 - 스포츠월드
