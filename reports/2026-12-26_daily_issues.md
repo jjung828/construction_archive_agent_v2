@@ -1,5 +1,320 @@
 # Daily Construction Issues - 2026-12-26
 
+## 금호건설 - [건설부동산 직썰] 주택 부진에 토목으로 눈 돌린 중견사…공공 SOC ‘수주전’ 가열 - 직썰
+- Category: 수주
+- Sentiment: 긍정
+- Importance: 3 / 5
+- Related articles: 1
+- Summary: 금호건설 관련 유사 기사 1건이 수집됨. 대표 기사: [건설부동산 직썰] 주택 부진에 토목으로 눈 돌린 중견사…공공 SOC ‘수주전’ 가열 - 직썰
+
+https://news.google.com/rss/articles/CBMiaEFVX3lxTFBIS201NzA3Nk9Rb0hBMjFVZVdjbHJ6YU9id1d3ZkhGTHl4VzU4ZXk4U0pYdTkxeDBWTk9jeElIMTE1TjdCdWRrUW1haGx1VHEydi1yTV9uaW5WUmJRazdpN1dwTXZmeXN30gFsQVVfeXFMUEdrNmZTaGhkaS1FT01lZFNLam03bFRSSTF6UnVRTEpLLVZpMmJoRzFHcmNRQlExVWRRaUZlVFotRmNJU0F3OFg2UVpUcWItZFpIRnljSWl3Q3EySW05WUJ1dE0weHVXdTB2LTZE?oc=5
+
+## 제일건설 - 현대건설, 5.2조 송파 대어 정조준…잠실장미·마천1구역 출격 - 더구루
+- Category: 기타
+- Sentiment: 중립
+- Importance: 5 / 5
+- Related articles: 1
+- Summary: 제일건설 관련 유사 기사 1건이 수집됨. 대표 기사: 현대건설, 5.2조 송파 대어 정조준…잠실장미·마천1구역 출격 - 더구루
+
+https://news.google.com/rss/articles/CBMiY0FVX3lxTE5qNEVPSXpsZUcwZHRxN3VMbHZxQjBRZU10NlAwcHhiYUpHZ2lEa05EQVpTQXR4QnJrUHNsT2s4bXdsRWZKbHJTZjRPOU9UTWsyb1JQUnJiVWxCVklVenJJWXY2Yw?oc=5
+
+## 계룡건설산업 - [건설부동산 직썰] 주택 부진에 토목으로 눈 돌린 중견사…공공 SOC ‘수주전’ 가열 - 직썰
+- Category: 수주
+- Sentiment: 긍정
+- Importance: 3 / 5
+- Related articles: 1
+- Summary: 계룡건설산업 관련 유사 기사 1건이 수집됨. 대표 기사: [건설부동산 직썰] 주택 부진에 토목으로 눈 돌린 중견사…공공 SOC ‘수주전’ 가열 - 직썰
+
+https://news.google.com/rss/articles/CBMiaEFVX3lxTFBIS201NzA3Nk9Rb0hBMjFVZVdjbHJ6YU9id1d3ZkhGTHl4VzU4ZXk4U0pYdTkxeDBWTk9jeElIMTE1TjdCdWRrUW1haGx1VHEydi1yTV9uaW5WUmJRazdpN1dwTXZmeXN30gFsQVVfeXFMUEdrNmZTaGhkaS1FT01lZFNLam03bFRSSTF6UnVRTEpLLVZpMmJoRzFHcmNRQlExVWRRaUZlVFotRmNJU0F3OFg2UVpUcWItZFpIRnljSWl3Q3EySW05WUJ1dE0weHVXdTB2LTZE?oc=5
+
+## 두산에너빌리티 - [기자수첩] 현대건설의 불완전한 동맹 : 네이버 블로그 - Naver Blog
+- Category: 기타
+- Sentiment: 중립
+- Importance: 1 / 5
+- Related articles: 1
+- Summary: 두산에너빌리티 관련 유사 기사 1건이 수집됨. 대표 기사: [기자수첩] 현대건설의 불완전한 동맹 : 네이버 블로그 - Naver Blog
+
+https://news.google.com/rss/articles/CBMijwFBVV95cUxNOFRDZEhtSV9oUkFITDJGamZnRzQ0ekRONkUxamtMN3ZlYkpHaWJYVlM0OFEwUVdyY2Y1RmtLS002NFFyUm9qeHVUMDJJTFY4ZWF5ZFJFdGtaQU1iOGhWb3RvbHR4V1paU1YtZF9LX2JrdmJoUnhiaFlrN1gyR3d2d04zWmN3QWxfOG5iX3NMWQ?oc=5
+
+## DL건설 - 10대 건설사 아파트 하자소송 1조원 돌파…GS건설 부담 최대 - Dosya Haber
+- Category: 소송·제재
+- Sentiment: 부정
+- Importance: 5 / 5
+- Related articles: 1
+- Summary: DL건설 관련 유사 기사 1건이 수집됨. 대표 기사: 10대 건설사 아파트 하자소송 1조원 돌파…GS건설 부담 최대 - Dosya Haber
+
+https://news.google.com/rss/articles/CBMia0FVX3lxTE9FdVJjcEwxaXNuaEwxT202MVYtdW5idFB5aGpZZFppZDlhWlhwa2x4WTJ6ZmFKX243Z3ZYWVJMMFBSY3p3QUtWeE1ySzJlRVktMy1lSjd6dGNlVU42TU9SbWJGZjBkM2V6Z253?oc=5
+
+## 한화 - 한화오션 거제조선소 도크서 43세 근로자 추락…약 10m 아래로 떨어져 - 국제뉴스
+- Category: 기타
+- Sentiment: 중립
+- Importance: 5 / 5
+- Related articles: 1
+- Summary: 한화 관련 유사 기사 1건이 수집됨. 대표 기사: 한화오션 거제조선소 도크서 43세 근로자 추락…약 10m 아래로 떨어져 - 국제뉴스
+
+https://news.google.com/rss/articles/CBMibkFVX3lxTE9zeDNnbEZCWWpQU3RkZFAtdm4zSWhrX2NZT3JVMC04QlRpVjJJVkFKS0hoZlVBR1dxX2Q0cGotNGxLeV9PRnhpbXRQdmI4azdFMndzVGpGSTRHdi1Ud1BxNXJxNVNSRlptQkFxZld3?oc=5
+
+## 한화 - 7년 개발·3,877억원 양산 계약…‘천검’ 국가 R&D 최우수 - 산학뉴스
+- Category: 수주
+- Sentiment: 긍정
+- Importance: 1 / 5
+- Related articles: 1
+- Summary: 한화 관련 유사 기사 1건이 수집됨. 대표 기사: 7년 개발·3,877억원 양산 계약…‘천검’ 국가 R&D 최우수 - 산학뉴스
+
+https://news.google.com/rss/articles/CBMia0FVX3lxTFBLdUVzUDlWNWN6M0RRd1pWejhmSUc2SGtVM09iaXFjVkN1MC1TT1BVUlMyZ09DR2pMX3paakJvRU5mcEl3WmlJLTlCSDFvRlZkQ2l3YjcybXU2UTFtZDQyczdwRXBZNGhLRlJV?oc=5
+
+## 한화 - 경남 거제 한화오션서 40대 근로자 추락해 숨져 - 연합뉴스
+- Category: 기타
+- Sentiment: 중립
+- Importance: 1 / 5
+- Related articles: 1
+- Summary: 한화 관련 유사 기사 1건이 수집됨. 대표 기사: 경남 거제 한화오션서 40대 근로자 추락해 숨져 - 연합뉴스
+
+https://news.google.com/rss/articles/CBMiW0FVX3lxTE9BMDV2VU9CYW9TaGRaS25CWjJfSkF5NXRSeDdPMWNCY21CTHduMTBoQktWQUtOR2tjNWJtNmdqM1VnYmtkZU5yeHJPUHUyUUtXajRHMG1oMm9yRjjSAWBBVV95cUxNbkZCbU1CclBIV0lzdzBhbllaZ0RQU0VEamVBQ2lCdzNJbW9aUElfelhpMUI3bzdRQUYwclV5SlFNeTZyb0dUdnU4UFhXSWM0YjloZmZkbmlGNl92SUxjVG0?oc=5
+
+## 한화 - 성탄절 거제 한화오션서 40대 노동자 추락 숨져…노조 전사 작업중지 - 공감신문
+- Category: 기타
+- Sentiment: 중립
+- Importance: 5 / 5
+- Related articles: 1
+- Summary: 한화 관련 유사 기사 1건이 수집됨. 대표 기사: 성탄절 거제 한화오션서 40대 노동자 추락 숨져…노조 전사 작업중지 - 공감신문
+
+https://news.google.com/rss/articles/CBMiaEFVX3lxTE1QWkhGUHpQVXNVQ1JhdUxFQWxISW9PTG5QbkNYN2FLaFFMZm90cHFQTEl6Mm1BRHhqa1kydEkxLWF3Zi1fQmd3S1dGTWZqYmxoQzNKeVRyQjQtYUdGR2J4bnVHSHV3Q0pI?oc=5
+
+## 한화 - 한화오션 거제사업장서 40대 노동자 추락사 - 뉴스토마토
+- Category: 기타
+- Sentiment: 중립
+- Importance: 1 / 5
+- Related articles: 1
+- Summary: 한화 관련 유사 기사 1건이 수집됨. 대표 기사: 한화오션 거제사업장서 40대 노동자 추락사 - 뉴스토마토
+
+https://news.google.com/rss/articles/CBMiYEFVX3lxTE9ZYWpTdVBlbVMxVWpCVHp0NHllM3R1OXMwOGg0SVh4TUdLNEFDSWhhZEF5bUhOZ3NXMjJNa2JjTm1Va3ppaWJtd1pVUmFuUkdmZUZKVFVvWmlOeHJpbnViYw?oc=5
+
+## 한화 - 성탄절 한화오션 거제조선소에서 40대 또 추락사 - 해양통신
+- Category: 기타
+- Sentiment: 중립
+- Importance: 5 / 5
+- Related articles: 1
+- Summary: 한화 관련 유사 기사 1건이 수집됨. 대표 기사: 성탄절 한화오션 거제조선소에서 40대 또 추락사 - 해양통신
+
+https://news.google.com/rss/articles/CBMiYEFVX3lxTE0yczRPTTJwLU5Dd1hlaW5ETWV4NkJvQTJseEZRbVNOeVd4Ylp1VGRSNmJ1am1xOWlxa2ZDYURzZ1RhQWNRSTIta05GTTFXN2NRbkpCNlp2RUdUb0hIek1hZA?oc=5
+
+## 한화 - [K-방산 AtoZ] 독일 장갑차보다 비쌌는데…호주軍 평가표로 본 한화 '레드백' 저력 - 더구루
+- Category: 기타
+- Sentiment: 중립
+- Importance: 1 / 5
+- Related articles: 1
+- Summary: 한화 관련 유사 기사 1건이 수집됨. 대표 기사: [K-방산 AtoZ] 독일 장갑차보다 비쌌는데…호주軍 평가표로 본 한화 '레드백' 저력 - 더구루
+
+https://news.google.com/rss/articles/CBMiXkFVX3lxTE1fWGVZQjBkZXZBSlFHVnJZLXJoUUN2TDZvQWhRMzJ1YkJQXzFaS2VUUmNhR081bUk1OEF3d0FXY05kRC1Bakh5NnF1dnhCTnNOM1pmNExyWTIzNGI5aHc?oc=5
+
+## HDC현대산업개발 - 호데코(HDC)는 채권 발행 HDC425001을 통해 약 2천만 주의 전환사채를 발행합니다. - Vietnam.vn
+- Category: 기타
+- Sentiment: 중립
+- Importance: 1 / 5
+- Related articles: 1
+- Summary: HDC현대산업개발 관련 유사 기사 1건이 수집됨. 대표 기사: 호데코(HDC)는 채권 발행 HDC425001을 통해 약 2천만 주의 전환사채를 발행합니다. - Vietnam.vn
+
+https://news.google.com/rss/articles/CBMipgFBVV95cUxNLXJEamlmZk9oenZJSkd4YzFXOGlaUDU2bWVHc2lMdTFTU0VEczRjSlZUeTJVejluUUdVUC1Ia0FQYzN2Mm5heEloMlk1dkNmWGxpOFd3ZVFlOTRCOTZZWEhXZmJrcy10UFlETHVZWnQzcG16OTg5dU03SDBoVWUzU2ZxV0tRVnVOb3BzNnExYzJRd1Q5Y1ZFSkxxdGdLYWhzOTlWYTR3?oc=5
+
+## 롯데건설 - 현대건설, 5.2조 송파 대어 정조준…잠실장미·마천1구역 출격 - 더구루
+- Category: 기타
+- Sentiment: 중립
+- Importance: 5 / 5
+- Related articles: 1
+- Summary: 롯데건설 관련 유사 기사 1건이 수집됨. 대표 기사: 현대건설, 5.2조 송파 대어 정조준…잠실장미·마천1구역 출격 - 더구루
+
+https://news.google.com/rss/articles/CBMiY0FVX3lxTE5qNEVPSXpsZUcwZHRxN3VMbHZxQjBRZU10NlAwcHhiYUpHZ2lEa05EQVpTQXR4QnJrUHNsT2s4bXdsRWZKbHJTZjRPOU9UTWsyb1JQUnJiVWxCVklVenJJWXY2Yw?oc=5
+
+## 포스코이앤씨 - 10대 건설사 아파트 하자소송 1조원 돌파…GS건설 부담 최대 - Dosya Haber
+- Category: 소송·제재
+- Sentiment: 부정
+- Importance: 5 / 5
+- Related articles: 1
+- Summary: 포스코이앤씨 관련 유사 기사 1건이 수집됨. 대표 기사: 10대 건설사 아파트 하자소송 1조원 돌파…GS건설 부담 최대 - Dosya Haber
+
+https://news.google.com/rss/articles/CBMia0FVX3lxTE9FdVJjcEwxaXNuaEwxT202MVYtdW5idFB5aGpZZFppZDlhWlhwa2x4WTJ6ZmFKX243Z3ZYWVJMMFBSY3p3QUtWeE1ySzJlRVktMy1lSjd6dGNlVU42TU9SbWJGZjBkM2V6Z253?oc=5
+
+## 포스코이앤씨 - [기자수첩] 현대건설의 불완전한 동맹 : 네이버 블로그 - Naver Blog
+- Category: 기타
+- Sentiment: 중립
+- Importance: 1 / 5
+- Related articles: 1
+- Summary: 포스코이앤씨 관련 유사 기사 1건이 수집됨. 대표 기사: [기자수첩] 현대건설의 불완전한 동맹 : 네이버 블로그 - Naver Blog
+
+https://news.google.com/rss/articles/CBMijwFBVV95cUxNOFRDZEhtSV9oUkFITDJGamZnRzQ0ekRONkUxamtMN3ZlYkpHaWJYVlM0OFEwUVdyY2Y1RmtLS002NFFyUm9qeHVUMDJJTFY4ZWF5ZFJFdGtaQU1iOGhWb3RvbHR4V1paU1YtZF9LX2JrdmJoUnhiaFlrN1gyR3d2d04zWmN3QWxfOG5iX3NMWQ?oc=5
+
+## 포스코이앤씨 - 현대건설, 5.2조 송파 대어 정조준…잠실장미·마천1구역 출격 - 더구루
+- Category: 기타
+- Sentiment: 중립
+- Importance: 5 / 5
+- Related articles: 1
+- Summary: 포스코이앤씨 관련 유사 기사 1건이 수집됨. 대표 기사: 현대건설, 5.2조 송파 대어 정조준…잠실장미·마천1구역 출격 - 더구루
+
+https://news.google.com/rss/articles/CBMiY0FVX3lxTE5qNEVPSXpsZUcwZHRxN3VMbHZxQjBRZU10NlAwcHhiYUpHZ2lEa05EQVpTQXR4QnJrUHNsT2s4bXdsRWZKbHJTZjRPOU9UTWsyb1JQUnJiVWxCVklVenJJWXY2Yw?oc=5
+
+## 현대엔지니어링 - [기자수첩] 끝내 퇴근하지 못한 사람들 - 뉴스로드
+- Category: 기타
+- Sentiment: 중립
+- Importance: 1 / 5
+- Related articles: 1
+- Summary: 현대엔지니어링 관련 유사 기사 1건이 수집됨. 대표 기사: [기자수첩] 끝내 퇴근하지 못한 사람들 - 뉴스로드
+
+https://news.google.com/rss/articles/CBMia0FVX3lxTE9wakZ1amg1bVN3VzdCOU9yWVFxZG9mbWtaeHRybUhacVYtcHR6Y0ZQcFJ6X0NGN25YOE1SbnBBNDRvUkw4RGM0cUJGNUJiZlRiS19Rbk0zTHQ1M3N1dlZwQy1XeXk1dlpkVUhV0gFvQVVfeXFMTTZxaTk0X0tBZlZPNFJYSzgxVUJsVndtalU2clMwTUk1c1JxRW1TVVlxMUtmZ1lvdmZzd2o4MkZXXzkzOVgtQVFhdzQ4cE9HUjBldHlKOUpUSEVmX0RVWlJWR2xQUU83dklNWm1SMmNv?oc=5
+
+## 현대엔지니어링 - 현대엔지니어링, 사랑나눔기금 2억원 기부…누적 12억5000만원 - 웹이코노미
+- Category: 기타
+- Sentiment: 중립
+- Importance: 1 / 5
+- Related articles: 1
+- Summary: 현대엔지니어링 관련 유사 기사 1건이 수집됨. 대표 기사: 현대엔지니어링, 사랑나눔기금 2억원 기부…누적 12억5000만원 - 웹이코노미
+
+https://news.google.com/rss/articles/CBMickFVX3lxTFAzNXRTYWs4ZTF1R295ZkNmRGxHTXdsWVUyVXI5NDRRQkRxdmZTeExXaGxzOWprUkx4VTcyMGtwdlFoc3p1UDN4TXoyc2RUUTFsc0VDeFl0bW5XNXRmWExqOFIxV0pDX0k4c3kwNk9LaERUUQ?oc=5
+
+## GS건설 - 현대건설, 5.2조 송파 대어 정조준…잠실장미·마천1구역 출격 - 더구루
+- Category: 기타
+- Sentiment: 중립
+- Importance: 5 / 5
+- Related articles: 1
+- Summary: GS건설 관련 유사 기사 1건이 수집됨. 대표 기사: 현대건설, 5.2조 송파 대어 정조준…잠실장미·마천1구역 출격 - 더구루
+
+https://news.google.com/rss/articles/CBMiY0FVX3lxTE5qNEVPSXpsZUcwZHRxN3VMbHZxQjBRZU10NlAwcHhiYUpHZ2lEa05EQVpTQXR4QnJrUHNsT2s4bXdsRWZKbHJTZjRPOU9UTWsyb1JQUnJiVWxCVklVenJJWXY2Yw?oc=5
+
+## DL이앤씨 - 10대 건설사 아파트 하자소송 1조원 돌파…GS건설 부담 최대 - Dosya Haber
+- Category: 소송·제재
+- Sentiment: 부정
+- Importance: 5 / 5
+- Related articles: 1
+- Summary: DL이앤씨 관련 유사 기사 1건이 수집됨. 대표 기사: 10대 건설사 아파트 하자소송 1조원 돌파…GS건설 부담 최대 - Dosya Haber
+
+https://news.google.com/rss/articles/CBMia0FVX3lxTE9FdVJjcEwxaXNuaEwxT202MVYtdW5idFB5aGpZZFppZDlhWlhwa2x4WTJ6ZmFKX243Z3ZYWVJMMFBSY3p3QUtWeE1ySzJlRVktMy1lSjd6dGNlVU42TU9SbWJGZjBkM2V6Z253?oc=5
+
+## DL이앤씨 - GS건설·대우건설 1%대 상승…건설주 희비 갈려, 계룡건설 3%대 하락 - CBC뉴스
+- Category: 기타
+- Sentiment: 중립
+- Importance: 1 / 5
+- Related articles: 1
+- Summary: DL이앤씨 관련 유사 기사 1건이 수집됨. 대표 기사: GS건설·대우건설 1%대 상승…건설주 희비 갈려, 계룡건설 3%대 하락 - CBC뉴스
+
+https://news.google.com/rss/articles/CBMiaEFVX3lxTE9nNlowVml0MW9jT2xhVWNHRnZ6M1Fnd1V6NU9PZm9FWVh3NGh1VG1xaWJOcTN1bng1c1NGTTAxZEt5SnhMdVVSNk0tS2lYMHdIdFhLZUxDLW51Y0VIUXNLQlhfbWJ0Uk1o?oc=5
+
+## DL이앤씨 - [기자수첩] 끝내 퇴근하지 못한 사람들 - 뉴스로드
+- Category: 기타
+- Sentiment: 중립
+- Importance: 1 / 5
+- Related articles: 1
+- Summary: DL이앤씨 관련 유사 기사 1건이 수집됨. 대표 기사: [기자수첩] 끝내 퇴근하지 못한 사람들 - 뉴스로드
+
+https://news.google.com/rss/articles/CBMia0FVX3lxTE9wakZ1amg1bVN3VzdCOU9yWVFxZG9mbWtaeHRybUhacVYtcHR6Y0ZQcFJ6X0NGN25YOE1SbnBBNDRvUkw4RGM0cUJGNUJiZlRiS19Rbk0zTHQ1M3N1dlZwQy1XeXk1dlpkVUhV0gFvQVVfeXFMTTZxaTk0X0tBZlZPNFJYSzgxVUJsVndtalU2clMwTUk1c1JxRW1TVVlxMUtmZ1lvdmZzd2o4MkZXXzkzOVgtQVFhdzQ4cE9HUjBldHlKOUpUSEVmX0RVWlJWR2xQUU83dklNWm1SMmNv?oc=5
+
+## 대우건설 - 10대 건설사 아파트 하자소송 1조원 돌파…GS건설 부담 최대 - Dosya Haber
+- Category: 소송·제재
+- Sentiment: 부정
+- Importance: 5 / 5
+- Related articles: 1
+- Summary: 대우건설 관련 유사 기사 1건이 수집됨. 대표 기사: 10대 건설사 아파트 하자소송 1조원 돌파…GS건설 부담 최대 - Dosya Haber
+
+https://news.google.com/rss/articles/CBMia0FVX3lxTE9FdVJjcEwxaXNuaEwxT202MVYtdW5idFB5aGpZZFppZDlhWlhwa2x4WTJ6ZmFKX243Z3ZYWVJMMFBSY3p3QUtWeE1ySzJlRVktMy1lSjd6dGNlVU42TU9SbWJGZjBkM2V6Z253?oc=5
+
+## 대우건설 - [기자수첩] 현대건설의 불완전한 동맹 : 네이버 블로그 - Naver Blog
+- Category: 기타
+- Sentiment: 중립
+- Importance: 1 / 5
+- Related articles: 1
+- Summary: 대우건설 관련 유사 기사 1건이 수집됨. 대표 기사: [기자수첩] 현대건설의 불완전한 동맹 : 네이버 블로그 - Naver Blog
+
+https://news.google.com/rss/articles/CBMijwFBVV95cUxNOFRDZEhtSV9oUkFITDJGamZnRzQ0ekRONkUxamtMN3ZlYkpHaWJYVlM0OFEwUVdyY2Y1RmtLS002NFFyUm9qeHVUMDJJTFY4ZWF5ZFJFdGtaQU1iOGhWb3RvbHR4V1paU1YtZF9LX2JrdmJoUnhiaFlrN1gyR3d2d04zWmN3QWxfOG5iX3NMWQ?oc=5
+
+## 현대건설 - “비싸게 분양하더니 이렇게 밖에 못 짓나요?”…10대 건설사 하자 봤더니 - 매일경제
+- Category: 분양
+- Sentiment: 중립
+- Importance: 3 / 5
+- Related articles: 1
+- Summary: 현대건설 관련 유사 기사 1건이 수집됨. 대표 기사: “비싸게 분양하더니 이렇게 밖에 못 짓나요?”…10대 건설사 하자 봤더니 - 매일경제
+
+https://news.google.com/rss/articles/CBMiWEFVX3lxTFA4cjBfanBPQkl1MXA4aG95V2dmc3NyMmc2Y3JqYWJyMU9sMkJZTnFPNzFIU1F4OTJPN0pzazRNODhwWWRMQWFnakVjcHJlcmFocW03NHhVQVU?oc=5
+
+## 현대건설 - [오피셜 임박] 좌절 또 좌절! '세계 최고' 김연경이 가르쳐도 결국 불가능...! 인쿠시, 현대건설 아시아쿼터로 가기 힘들어졌다 - Naver Blog
+- Category: 기타
+- Sentiment: 중립
+- Importance: 1 / 5
+- Related articles: 1
+- Summary: 현대건설 관련 유사 기사 1건이 수집됨. 대표 기사: [오피셜 임박] 좌절 또 좌절! '세계 최고' 김연경이 가르쳐도 결국 불가능...! 인쿠시, 현대건설 아시아쿼터로 가기 힘들어졌다 - Naver Blog
+
+https://news.google.com/rss/articles/CBMiX0FVX3lxTE1ON2xtcUFOQm5hbnpHYmxsVWJwXzRSTURwTHVEWldPZlVYOGVkb1RfZ3RYLUV3QnMxNWJ5NUZ4d3hUa0FTeExQU3ZSdURiU20zZFpuMkpOLTBlYUFMMVFB?oc=5
+
+## 현대건설 - 현대건설 ‘디에이치 반포124’…베일 벗었다 - 스포츠서울
+- Category: 기타
+- Sentiment: 중립
+- Importance: 1 / 5
+- Related articles: 1
+- Summary: 현대건설 관련 유사 기사 1건이 수집됨. 대표 기사: 현대건설 ‘디에이치 반포124’…베일 벗었다 - 스포츠서울
+
+https://news.google.com/rss/articles/CBMiWEFVX3lxTFAwbE1TVFRFeEVOZ3MycXo4ekIteW9Lb1NnWGd3OWFqSVJZNlVlQU9XUWk2bEcwMl85ekFCTHlmc0l2Zmg3OHBUY1UySFJZWlYyVzc4bHlITmM?oc=5
+
+## 현대건설 - 탈세 수사 받는 현대건설, 완전자본잠식 힐튼PFV서 - 브런치
+- Category: 소송·제재
+- Sentiment: 중립
+- Importance: 1 / 5
+- Related articles: 1
+- Summary: 현대건설 관련 유사 기사 1건이 수집됨. 대표 기사: 탈세 수사 받는 현대건설, 완전자본잠식 힐튼PFV서 - 브런치
+
+https://news.google.com/rss/articles/CBMiU0FVX3lxTE13MzlRVzZub0k3eWdkUVBXQVpNcHhJb0w5VHR3b1BmZ013SFJTR0xMaUhvN0hKeVhnbk14SUFVdlNOaXExT3cyZWpiX2N3YjBZYk9N?oc=5
+
+## 현대건설 - [기자수첩] 현대건설의 불완전한 동맹 : 네이버 블로그 - Naver Blog
+- Category: 기타
+- Sentiment: 중립
+- Importance: 1 / 5
+- Related articles: 1
+- Summary: 현대건설 관련 유사 기사 1건이 수집됨. 대표 기사: [기자수첩] 현대건설의 불완전한 동맹 : 네이버 블로그 - Naver Blog
+
+https://news.google.com/rss/articles/CBMijwFBVV95cUxNOFRDZEhtSV9oUkFITDJGamZnRzQ0ekRONkUxamtMN3ZlYkpHaWJYVlM0OFEwUVdyY2Y1RmtLS002NFFyUm9qeHVUMDJJTFY4ZWF5ZFJFdGtaQU1iOGhWb3RvbHR4V1paU1YtZF9LX2JrdmJoUnhiaFlrN1gyR3d2d04zWmN3QWxfOG5iX3NMWQ?oc=5
+
+## 현대건설 - 현대건설, 5.2조 송파 대어 정조준…잠실장미·마천1구역 출격 - 더구루
+- Category: 기타
+- Sentiment: 중립
+- Importance: 5 / 5
+- Related articles: 1
+- Summary: 현대건설 관련 유사 기사 1건이 수집됨. 대표 기사: 현대건설, 5.2조 송파 대어 정조준…잠실장미·마천1구역 출격 - 더구루
+
+https://news.google.com/rss/articles/CBMiY0FVX3lxTE5qNEVPSXpsZUcwZHRxN3VMbHZxQjBRZU10NlAwcHhiYUpHZ2lEa05EQVpTQXR4QnJrUHNsT2s4bXdsRWZKbHJTZjRPOU9UTWsyb1JQUnJiVWxCVklVenJJWXY2Yw?oc=5
+
+## 삼성물산 - “다른 상장사 지분 팔아라”…비핵심 자산 처분 압박 확산 [시그널] - 서울경제
+- Category: 소송·제재
+- Sentiment: 중립
+- Importance: 1 / 5
+- Related articles: 1
+- Summary: 삼성물산 관련 유사 기사 1건이 수집됨. 대표 기사: “다른 상장사 지분 팔아라”…비핵심 자산 처분 압박 확산 [시그널] - 서울경제
+
+https://news.google.com/rss/articles/CBMiUkFVX3lxTE1aMUhEQnZKZUtiZHNhTnQzeDIxa1NiZU8xaVZSdzlXSnJfM1ZOTTJBcEJfWVpqM3JGVTZ3TkRXM1N6Zl95SHFKc1dEV0YwZFdINHfSAVNBVV95cUxPbmRmOF9Eb0YzSlQtQWlzTUE5aVgtTDlIeGs3VktySUdUa3JDeXFGbkZSSXVkTkVTdVpGM2lBTG1WTUU5VmpzS2JLSmhQZWNEeFIyWQ?oc=5
+
+## 삼성물산 - 깨어있는 지성으로 ‘가짜 민주주의’ 가면 벗어내길 - 더칼럼니스트
+- Category: 기타
+- Sentiment: 중립
+- Importance: 1 / 5
+- Related articles: 1
+- Summary: 삼성물산 관련 유사 기사 1건이 수집됨. 대표 기사: 깨어있는 지성으로 ‘가짜 민주주의’ 가면 벗어내길 - 더칼럼니스트
+
+https://news.google.com/rss/articles/CBMiU0FVX3lxTE5pZzdrUVFnelkxazUxWng4dXpQdkNWZmU2V053STdhZEx0cmJhaFQtaEhZdkxFV01HWGR0bjZJYnhYZVJ2TzhueWxCRkJrNzlOSU4w?oc=5
+
+## 삼성물산 - 건설과 핀테크 손잡아... 삼성물산, 토스페이먼츠와 공간-핀테크 서비스 개발 - 핀테크경제신문
+- Category: 기타
+- Sentiment: 긍정
+- Importance: 1 / 5
+- Related articles: 1
+- Summary: 삼성물산 관련 유사 기사 1건이 수집됨. 대표 기사: 건설과 핀테크 손잡아... 삼성물산, 토스페이먼츠와 공간-핀테크 서비스 개발 - 핀테크경제신문
+
+https://news.google.com/rss/articles/CBMiaEFVX3lxTE92aUlTSEt1R01XTUVZUmJ5elpDaFROanhDRExXWXNuVzRncU9vSDZQenlPdlBJeFlZWTFEYlJra2I1SktEcEVvSWIwbjZBdEIwUjBJNHZlSjlicFc5c3RFbGg3UzFsVTc0?oc=5
+
+## 삼성물산 - 현대건설, 5.2조 송파 대어 정조준…잠실장미·마천1구역 출격 - 더구루
+- Category: 기타
+- Sentiment: 중립
+- Importance: 5 / 5
+- Related articles: 1
+- Summary: 삼성물산 관련 유사 기사 1건이 수집됨. 대표 기사: 현대건설, 5.2조 송파 대어 정조준…잠실장미·마천1구역 출격 - 더구루
+
+https://news.google.com/rss/articles/CBMiY0FVX3lxTE5qNEVPSXpsZUcwZHRxN3VMbHZxQjBRZU10NlAwcHhiYUpHZ2lEa05EQVpTQXR4QnJrUHNsT2s4bXdsRWZKbHJTZjRPOU9UTWsyb1JQUnJiVWxCVklVenJJWXY2Yw?oc=5
+
 ## 대방건설 - 청약홈 분양정보 오늘 뜬 분양·임대 30건｜접수·당첨·계약 일정 확인 (2026년 12월 26일) - 민심뉴스
 - Category: 수주
 - Sentiment: 긍정
